@@ -1,0 +1,103 @@
+{
+  "title": "How to huff: four steps",
+  "desc": "Four numbered panels. 1 Breathe in slowly and deeply. 2 Hold for 2 to 3 seconds. 3 Huff the air out with your mouth open, as if fogging up a mirror. 4 Rest and breathe gently. A note below says a small breath in with a long huff moves phlegm from lower down in the lungs, and a big breath in with a short huff moves phlegm from higher up.",
+  "caption": "The huff is part of the active cycle of breathing technique. A physiotherapist will show you how many breaths and huffs suit you.",
+  "credit": "Steps checked against the East Kent Hospitals NHS Foundation Trust patient leaflet \"Active cycle of breathing technique (ACBT)\".",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Steps checked against: East Kent Hospitals University NHS Foundation Trust, Respiratory Physiotherapy, \"Active cycle of breathing technique (ACBT)\" patient leaflet, https://leaflets.ekhuft.nhs.uk/active-cycle-of-breathing-technique/html (opened 4 Dec 2026). Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "steps": true,
+    "cols": 4,
+    "notes": [
+      "Small breath in, long huff: moves phlegm from lower down",
+      "Big breath in, short huff: moves phlegm from higher up"
+    ],
+    "panels": [
+      {
+        "src": "huff-steps-1",
+        "heading": "Breathe in",
+        "text": [
+          "slowly and deeply"
+        ],
+        "alt": "Side view of a see-through upper body breathing in through the nose: a large arrow points into the nose and the lungs swell, with the airways lit up.",
+        "arrows": [
+          {
+            "tone": "in",
+            "bold": true,
+            "x1": 25,
+            "y1": 25.700000000000003,
+            "x2": 49,
+            "y2": 30.200000000000003
+          }
+        ]
+      },
+      {
+        "src": "huff-steps-2",
+        "heading": "Hold",
+        "text": [
+          "for 2 to 3 seconds"
+        ],
+        "alt": "The same figure holding the breath: the lungs stay full and glow, and a stopwatch symbol shows the short hold.",
+        "icons": [
+          {
+            "type": "timer",
+            "x": 33,
+            "y": 33.7,
+            "r": 6.5
+          }
+        ]
+      },
+      {
+        "src": "huff-steps-3",
+        "heading": "Huff out",
+        "text": [
+          "mouth open, like fogging a mirror"
+        ],
+        "alt": "The same figure leaning slightly forward and huffing air out of the mouth: a large arrow and a puff of air leave the mouth, and the lungs are smaller.",
+        "arrows": [
+          {
+            "tone": "out",
+            "bold": true,
+            "x1": 41.6,
+            "y1": 40.2,
+            "x2": 16.6,
+            "y2": 45.2
+          }
+        ],
+        "icons": [
+          {
+            "type": "puff",
+            "x": 13.600000000000001,
+            "y": 47.2,
+            "r": 3.2
+          }
+        ]
+      },
+      {
+        "src": "huff-steps-4",
+        "heading": "Rest",
+        "text": [
+          "and breathe gently"
+        ],
+        "alt": "The same figure resting with relaxed shoulders, breathing gently: two small arrows show quiet breathing in and out of the nose.",
+        "arrows": [
+          {
+            "tone": "in",
+            "x1": 37.6,
+            "y1": 28,
+            "x2": 48.6,
+            "y2": 30.5
+          },
+          {
+            "tone": "in",
+            "x1": 48.6,
+            "y1": 33.5,
+            "x2": 37.6,
+            "y2": 36
+          }
+        ]
+      }
+    ]
+  }
+}

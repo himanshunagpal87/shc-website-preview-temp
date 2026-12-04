@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="hi-t hi-d" class="xp xp-hi" role="img" viewBox="0 0 320 400"><title id="hi-t">Spine and leaf illustration</title><desc id="hi-d">A line illustration of a gently curved spine with a leaf growing from its top, inside a soft circle.</desc><style>.xp-hi .hi-bg{fill:var(--green-soft)}
+.xp-hi .hi-c{fill:var(--surface);stroke:var(--gold);stroke-width:1.5}
+.xp-hi .hi-g{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round}
+.xp-hi .hi-v{fill:var(--surface);stroke:var(--navy);stroke-width:3}
+.xp-hi .hi-st{fill:none;stroke:var(--green);stroke-width:3;stroke-linecap:round}
+.xp-hi .hi-lf{fill:var(--green-soft);stroke:var(--green);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-hi .hi-lfg{animation:hi-in 1.2s .3s ease-out both;transform-box:fill-box;transform-origin:left bottom}
+}
+@keyframes hi-in{from{opacity:0;transform:scale(.7)}}</style><rect width="320" height="400" class="hi-bg"/><circle cx="160" cy="216" r="132" class="hi-c"/><path d="M150 96c-10 64 32 134 14 254" class="hi-g"/><rect width="34" height="18" x="132" y="104" class="hi-v" rx="8"/><rect width="36" height="19" x="130" y="128" class="hi-v" rx="8"/><rect width="38" height="19" x="131" y="153" class="hi-v" rx="8"/><rect width="40" height="20" x="135" y="178" class="hi-v" rx="9"/><rect width="42" height="21" x="140" y="204" class="hi-v" rx="9"/><rect width="44" height="22" x="145" y="231" class="hi-v" rx="10"/><rect width="46" height="23" x="147" y="259" class="hi-v" rx="10"/><rect width="48" height="24" x="146" y="288" class="hi-v" rx="11"/><rect width="48" height="24" x="142" y="318" class="hi-v" rx="11"/><path d="M149 104c1-18 9-32 25-42" class="hi-st"/><g class="hi-lfg"><path d="M174 62c22-32 66-34 78-24-6 34-46 48-78 24m0 0 54-18" class="hi-lf"/><path d="M150 88c-22-18-46-14-52-6 6 18 30 22 52 6m0 0-34-8" class="hi-lf"/></g></svg>

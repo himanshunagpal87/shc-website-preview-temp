@@ -1,0 +1,14 @@
+{
+  "dr-sonal-portrait": {
+    "sig": "04d67c6c13f0",
+    "source": "dr-sonal-portrait.jpg",
+    "widths": [
+      180
+    ],
+    "bytes": {
+      "180.avif": 2962,
+      "180.webp": 3728,
+      "180.jpg": 5428
+    }
+  }
+}

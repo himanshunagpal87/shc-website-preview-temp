@@ -1,0 +1,6 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "no-inline-style": ["error", { "allowedProperties": ["display", "flex", "left", "top", "--ratio", "--focus", "--ar", "--arn", "--sw", "--cols"] }]
+  }
+}

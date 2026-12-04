@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="tb-t tb-d" class="xp xp-tb" role="img" viewBox="0 0 320 320"><title id="tb-t">Breathing</title><desc id="tb-d">A calm cover image: a simple outline of the lungs with soft waves of air around it.</desc><style>.xp-tb .tb-bg{fill:var(--green-soft)}
+.xp-tb .tb-w{fill:none;stroke:var(--green);stroke-width:2;stroke-linecap:round;opacity:.45}
+.xp-tb .tb-l{fill:var(--surface);stroke:var(--navy);stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.xp-tb .tb-a{fill:none;stroke:var(--navy);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}</style><rect width="320" height="320" class="tb-bg"/><path d="M20 80q40-20 80 0t80 0m20 170q40-20 80 0t80 0m-380 20q40-20 80 0t80 0m40-220q40-20 80 0t80 0" class="tb-w"/><path d="M150 110c-38-6-58 50-54 112q28 14 54-8Zm20 0c38-6 58 50 54 112q-28 14-54-8Z" class="tb-l"/><path d="M160 72v56m0 0-14 18m14-18 14 18" class="tb-a"/></svg>

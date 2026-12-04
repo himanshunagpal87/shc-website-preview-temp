@@ -2,11 +2,11 @@
    - Nothing loads until an ID is set in CONFIG.
    - Cloudflare Web Analytics sets no cookie and counts every visit.
    - Google Analytics loads only after the visitor presses Accept. With Decline: no request, no cookie.
-   - Events carry the page type and page title only. Never a name, a phone number or anything typed in a form. */
+   - Events carry the page path and a fixed button position only. Never a name, a phone number or anything typed in a form. */
 (function () {
   const CONFIG = {
-    ga4: "",        // Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX"
-    cloudflare: "", // Cloudflare Web Analytics token
+    ga4: "G-51VEJWN9ZB",        // Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX"
+    cloudflare: "7d10a46f3725444d8231115481af1615", // Cloudflare Web Analytics token (public beacon id)
   };
   const CHOICE = "shc-consent";
   const here = document.currentScript ? document.currentScript.src : location.href;
@@ -36,17 +36,12 @@
     }
   } catch (e) { /* storage unavailable: the booking is simply sent without a source */ }
 
-  const canonical = document.querySelector('link[rel="canonical"]');
-  const path = canonical ? new URL(canonical.href).pathname : location.pathname;
-  const pageType = path === "/" ? "home"
-    : path.startsWith("/articles/") || path.startsWith("/article") ? "article"
-    : path.startsWith("/services/") ? "service"
-    : path.startsWith("/conditions/") ? "condition"
-    : path.replace(/^\/|\.html$|\/$/g, "") || "page";
-
+  // Every event goes through here: nothing is sent unless Google loaded AND the visitor's choice is "granted".
+  // Parameters are the page path plus fixed labels (button position). Never anything the visitor typed.
   window.shcTrack = function (name, params) {
-    if (typeof window.gtag !== "function") return;
-    window.gtag("event", name, Object.assign({ page_type: pageType, page_name: document.title.split(" | ")[0] }, params || {}));
+    if (typeof window.gtag !== "function" || store.get(CHOICE) !== "granted") return false;
+    window.gtag("event", name, Object.assign({ page_path: location.pathname }, params || {}));
+    return true;
   };
 
   function loadGoogle() {
@@ -99,16 +94,22 @@
   }
 
   // Events. booking.js reports otp_requested, booking_submitted and contact_form_submitted itself.
+  // One click handler for every link or button. data-event names the event and data-pos the button position;
+  // links without data-event are still recognised by href. site.js does not count clicks.
   document.addEventListener("click", (e) => {
-    const a = e.target.closest ? e.target.closest("a[href]") : null;
-    if (!a) return;
-    const href = a.getAttribute("href");
-    if (href.startsWith("tel:")) window.shcTrack("click_call");
-    else if (href.includes("wa.me/")) window.shcTrack("click_whatsapp");
-    else if (href.includes("maps.app.goo.gl") || href.includes("google.com/maps")) window.shcTrack("click_directions");
+    const el = e.target.closest ? e.target.closest("[data-event], a[href]") : null;
+    if (!el) return;
+    const href = el.getAttribute("href") || "";
+    const name = el.getAttribute("data-event")
+      || (href.startsWith("tel:") ? "click_call" : href.includes("wa.me/") ? "click_whatsapp"
+        : href.includes("maps.app.goo.gl") || href.includes("google.com/maps") ? "click_directions" : "");
+    if (!name) return;
+    const pos = el.getAttribute("data-pos");
+    window.shcTrack(name, pos ? { position: pos } : {});
   });
   const booking = document.getElementById("bookingForm");
-  if (booking) booking.addEventListener("focusin", () => window.shcTrack("booking_started"), { once: true });
+  let started = false; // booking_started: once per page view, and only counted once it could actually be sent
+  if (booking) booking.addEventListener("focusin", () => { if (!started) started = window.shcTrack("booking_started"); });
   document.addEventListener("toggle", (e) => {
     if (e.target.matches && e.target.matches("details.faq-item") && e.target.open) {
       window.shcTrack("faq_opened", { question: e.target.querySelector("summary").textContent.trim().slice(0, 100) });

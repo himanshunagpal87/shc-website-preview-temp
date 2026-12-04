@@ -1,0 +1,83 @@
+{
+  "title": "Where does it hurt? Body map",
+  "desc": "A simple front-view outline of a person with eight labelled areas you can tap: neck, shoulder, elbow, chest and breathing, back, hip and leg (sciatica), knee, and ankle and heel. Each area links to the page about that problem.",
+  "caption": "Tap the area that hurts to read about common problems there.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "use": "Home page body map (index.html, hand-written): the image with tappable links positioned in % (see WP14 report for the markup).",
+    "alt": "A see-through 3D figure of a person seen from the front, showing the skeleton and the lungs.",
+    "panels": [
+      {
+        "src": "body-map"
+      }
+    ],
+    "spots": [
+      {
+        "t": "Neck",
+        "label": "Neck pain",
+        "href": "./conditions/neck-pain/",
+        "x": 50,
+        "y": 16.4,
+        "side": "l"
+      },
+      {
+        "t": "Shoulder",
+        "label": "Shoulder pain and frozen shoulder",
+        "href": "./conditions/frozen-shoulder/",
+        "x": 38.4,
+        "y": 21.7,
+        "side": "l"
+      },
+      {
+        "t": "Elbow",
+        "label": "Elbow pain: sports and overuse injuries",
+        "href": "./services/sports-injury-rehabilitation/",
+        "x": 34,
+        "y": 37.4,
+        "side": "l"
+      },
+      {
+        "t": "Chest and breathing",
+        "label": "Chest and breathing problems",
+        "href": "./services/cardiopulmonary-rehabilitation/",
+        "x": 54.2,
+        "y": 27.5,
+        "side": "r"
+      },
+      {
+        "t": "Back",
+        "label": "Back pain",
+        "href": "./conditions/back-pain/",
+        "x": 46.6,
+        "y": 38.5,
+        "side": "r"
+      },
+      {
+        "t": "Hip and leg",
+        "label": "Hip and leg pain, sciatica",
+        "href": "./conditions/sciatica/",
+        "x": 43.9,
+        "y": 50.3,
+        "side": "l"
+      },
+      {
+        "t": "Knee",
+        "label": "Knee pain",
+        "href": "./conditions/knee-pain-and-knee-replacement/",
+        "x": 55.4,
+        "y": 74.1,
+        "side": "r"
+      },
+      {
+        "t": "Ankle, heel",
+        "label": "Ankle and heel pain",
+        "href": "./articles/heel-pain-and-plantar-fasciitis-relief-for-morning-foot-pain/",
+        "x": 55,
+        "y": 94.2,
+        "side": "r"
+      }
+    ]
+  }
+}

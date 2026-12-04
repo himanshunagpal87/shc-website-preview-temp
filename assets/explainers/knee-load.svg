@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="kl-t kl-d" class="xp xp-kl" role="img" viewBox="0 0 320 420"><title id="kl-t">The knee and the muscles that share its load</title><desc id="kl-d">A simple side view of the leg, front on the left. Body weight passes down through the thigh bone to the shin bone at the knee joint. The kneecap sits at the front. The front thigh muscles (quadriceps), the back thigh muscles (hamstrings) and the calf muscles cross the knee and help support and control it.</desc><style>.xp-kl text{font-family:var(--font-body,sans-serif);font-size:13px;font-weight:600;fill:var(--navy)}
+.xp-kl .kl-s{font-size:12px;font-weight:400;fill:var(--text-soft)}
+.xp-kl .kl-bone{fill:var(--gold-soft);stroke:var(--text-soft);stroke-width:1.8;stroke-linejoin:round}
+.xp-kl .kl-q{fill:var(--green);fill-opacity:.35;stroke:var(--green);stroke-width:1.8}
+.xp-kl .kl-h{fill:var(--gold);fill-opacity:.45;stroke:var(--gold);stroke-width:1.8}
+.xp-kl .kl-c{fill:var(--navy);fill-opacity:.22;stroke:var(--navy);stroke-width:1.5}
+.xp-kl .kl-tn{fill:none;stroke:var(--green);stroke-width:4;stroke-linecap:round}
+.xp-kl .kl-ld{fill:none;stroke:var(--navy);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.xp-kl .kl-lead{fill:none;stroke:var(--text-soft);stroke-width:1.2}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-kl .kl-ld{animation:kl-dn .7s ease-out both}
+.is-in .xp-kl .kl-m{animation:kl-fade .5s ease-out both}
+.is-in .xp-kl .kl-m:nth-of-type(2){animation-delay:.3s}
+.is-in .xp-kl .kl-m:nth-of-type(3){animation-delay:.6s}
+}
+@keyframes kl-dn{from{opacity:0;transform:translateY(-10px)}}
+@keyframes kl-fade{from{opacity:0}}</style><path d="M160 4v20m-7-7 7 7 7-7" class="kl-ld"/><text x="172" y="18" class="kl-s">Body weight</text><path d="M151 32h18l3 158q7 16-5 20h-17q-11-4-4-20Z" class="kl-bone"/><path d="M146 218h29l-5 170h-17Z" class="kl-bone"/><path d="M153 388h19q10 10 6 22h-62q-6-8 6-14Z" class="kl-bone"/><g><path d="M144 40q-26 80-14 142h10q12-62 11-142Z" class="kl-m kl-q"/><path d="M169 52q25 78 15 154l-6 26h-6q10-92-5-170Z" class="kl-m kl-h"/><path d="M172 190q32 60 10 132l-10 66h-6q6-88 4-188Z" class="kl-m kl-c"/></g><ellipse cx="135" cy="196" class="kl-bone" rx="7" ry="14"/><path d="m136 211 11 25" class="kl-tn"/><path d="M122 110h12m-14 86h6m-6 122h37m21-248h28m-16 70h16m-31 74h31m-12 72h12" class="kl-lead"/><text x="116" y="106" text-anchor="end">Front thigh</text><text x="116" y="122" class="kl-s" text-anchor="end">(quadriceps)</text><text x="116" y="201" text-anchor="end">Kneecap</text><text x="116" y="323" text-anchor="end">Shin bone</text><text x="212" y="75">Thigh bone</text><text x="212" y="136">Back thigh</text><text x="212" y="152" class="kl-s">(hamstrings)</text><text x="212" y="219">Knee joint</text><text x="212" y="291">Calf muscles</text></svg>

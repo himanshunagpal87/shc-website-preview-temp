@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Style guide | Shivwik Holistic Care</title>
+<meta name="description" content="Internal design-system reference for the Shivwik Holistic Care website. Not for patients.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="preload" href="brand/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="brand/fonts/fraunces-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/home.css">
+<style>
+  /* Style-guide-only helpers. Tokens only, like site.css. */
+  .sg-label { font-size: var(--fs-sm); color: var(--text-soft); margin-block: var(--space-10) var(--space-3); font-weight: 600; }
+  .sg-label:first-child { margin-block-start: 0; }
+  .sg-row { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+  .sg-dark { background: var(--navy); padding: var(--space-6); border-radius: var(--radius); }
+  .sg-frame { position: relative; border: 1px dashed var(--border); border-radius: var(--radius); padding: var(--space-4); }
+  .sg-frame .site-nav.open { position: static; box-shadow: none; max-height: none; }
+  .sg-as-h1 { font-size: var(--fs-h1); line-height: 1.08; letter-spacing: -0.025em; max-width: 22ch; }
+  .sg-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); gap: var(--space-3); list-style: none; padding: 0; margin: 0; }
+  .sg-swatches li { font-size: var(--fs-sm); }
+  .sg-swatches li::before { content: ""; display: block; height: 3.5rem; border-radius: var(--radius-sm); border: 1px solid var(--border); margin-block-end: var(--space-2); background: var(--sw); }
+  .sg-type p + p { margin-block-start: var(--space-3); }
+  .sg-slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: var(--space-6); list-style: none; padding: 0; margin: 0; }
+  .sg-slot { border: 1px dashed var(--border); border-radius: var(--radius); padding: var(--space-3); background: var(--surface); }
+  .sg-slot .slot { min-height: 3rem; }
+  .sg-slot p { margin: var(--space-2) 0 0; font-size: var(--fs-sm); color: var(--text-soft); }
+  .sg-status { display: inline-block; padding: 0 var(--space-2); border-radius: var(--radius-sm); background: var(--gold-soft); color: var(--text); font-weight: 600; }
+  .sg-status[data-status="final"] { background: var(--green-soft); }
+  .sg-status[data-status="interim"] { background: var(--surface); outline: 1.5px solid var(--gold); }
+  .sg-slot--small .slot { max-width: 11.25rem; }
+  .sg-pulse { transform-box: fill-box; transform-origin: center; animation: sg-pulse 2.4s var(--ease-in-out) infinite alternate; }
+  @keyframes sg-pulse { from { transform: scale(1); } to { transform: scale(1.12); } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="closure-banner" role="status">Clinic closed on Thursday 25 December for Christmas. WhatsApp messages are answered the next day.</div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a href="./" class="logo" aria-label="Shivwik Holistic Care, home">
+      <img src="assets/logo-header.webp" alt="" width="46" height="48">
+      <span class="logo-text">Shivwik Holistic Care<small>Physiotherapy &amp; Rehabilitation</small></span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="Main">
+      <a href="./">Home</a>
+      <a href="conditions/">Conditions</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="articles.html">Articles</a>
+      <a href="styleguide.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+917407446000" class="header-phone" data-event="click_call" data-pos="header">+91&nbsp;74074&nbsp;46000</a>
+      <a href="#book" class="btn btn-primary btn-sm">Book appointment</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Home hero -->
+<section class="hero hero--home">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow">Style guide, components and tokens</span>
+      <h1>Physiotherapy in Paschim Vihar, led by Dr. Sonal Khera Nagpal</h1>
+      <p>One-to-one physiotherapy for back, neck and joint pain, and rehabilitation after illness or surgery.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/917407446000" class="btn btn-whatsapp" target="_blank" rel="noopener" data-event="click_whatsapp" data-pos="hero">Book on WhatsApp</a>
+        <a href="tel:+917407446000" class="btn btn-ghost" data-event="click_call" data-pos="hero">Call&nbsp;74074&nbsp;46000</a>
+      </div>
+      <a href="#book" class="text-link">Request an appointment online</a>
+      <p class="hero-note" data-live-hours-short><strong>Today:</strong> 9:30 AM to 1:00 PM and 4:00 PM to 6:00 PM</p>
+    </div>
+    <div class="hero-art">
+      <div class="slot slot--hero-dr-sonal slot--fallback" style="--ratio: 4/5" role="img" aria-label="Line illustration of a spine with a leaf, standing in for the clinic photo">
+        <svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M100 30c-14 22 14 40 0 62s14 40 0 62s14 40 0 62"/>
+          <path d="M84 52h32M86 84h28M84 116h32M86 148h28M84 180h32M86 212h28"/>
+          <path d="M108 70c26-22 52-16 62-8c-10 22-36 30-62 8z"/><path d="M108 70c18-2 34-4 50-8"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="trust-strip" aria-label="Credentials">
+  <div class="container">
+    <p class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>MPT (Cardiopulmonary)</strong>Master's in heart and lung physiotherapy</span></p>
+    <p class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Hospital background</strong>St. Stephen's, Bhagwan Mahaveer, Bhatia Global</span></p>
+    <p class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>One-to-one sessions</strong>The same physiotherapist from start to finish</span></p>
+    <p class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Registration</strong><span class="owner-token">&#91;&#91;OWNER:REG_NUMBER]]</span></span></p>
+  </div>
+</section>
+
+<!-- Tokens -->
+<section class="section" aria-labelledby="sg-tokens">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">From css/brand.css</span>
+      <h2 id="sg-tokens">Colour tokens</h2>
+      <p>Every colour on the site is one of these. Gold is never text on a light background.</p>
+    </div>
+    <ul class="sg-swatches">
+      <li style="--sw: var(--navy)">navy</li><li style="--sw: var(--navy-deep)">navy-deep</li><li style="--sw: var(--green)">green</li>
+      <li style="--sw: var(--green-soft)">green-soft</li><li style="--sw: var(--gold)">gold</li><li style="--sw: var(--gold-soft)">gold-soft</li>
+      <li style="--sw: var(--bg)">bg</li><li style="--sw: var(--surface)">surface</li><li style="--sw: var(--text)">text</li>
+      <li style="--sw: var(--text-soft)">text-soft</li><li style="--sw: var(--border)">border</li><li style="--sw: var(--danger)">danger</li>
+    </ul>
+    <p class="sg-label">Type</p>
+    <div class="sg-type prose">
+      <h2>Section heading, Fraunces 600</h2>
+      <h3>Card and item title</h3>
+      <p>Body text is Inter 400 at 17 px on phones and 18 px from 768 px, line height 1.6, measure under 68 characters. <strong>Strong text is 600.</strong> <a href="#main">An inline link</a> is green and underlined.</p>
+      <p class="field-hint">Small text and hints use text-soft.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Brand slots -->
+<section class="section" aria-labelledby="sg-slots">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">From brand/brand.json</span>
+      <h2 id="sg-slots">Brand slots</h2>
+      <p>Every image the site shows, as it looks now. An empty dashed frame means no photo yet and no fallback (the page shows nothing there). Replace a file in <code>brand/photos/</code>, run <code>node tools/brand.mjs apply</code>, and it changes here and on every page. <code>node tools/brand.mjs status</code> prints the same list.</p>
+    </div>
+    <ul class="sg-slots">
+      <li class="sg-slot">
+        <!-- build:img hero-dr-sonal --><div class="slot slot--hero-dr-sonal slot--fallback" style="--ratio: 4/5" role="img" aria-label="Dr. Sonal Khera Nagpal guiding a patient through an exercise at Shivwik Holistic Care"><svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="hi-t hi-d" class="xp xp-hi" role="img" viewBox="0 0 320 400"><title id="hi-t">Spine and leaf illustration</title><desc id="hi-d">A line illustration of a gently curved spine with a leaf growing from its top, inside a soft circle.</desc><style>.xp-hi .hi-bg{fill:var(--green-soft)}
+.xp-hi .hi-c{fill:var(--surface);stroke:var(--gold);stroke-width:1.5}
+.xp-hi .hi-g{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round}
+.xp-hi .hi-v{fill:var(--surface);stroke:var(--navy);stroke-width:3}
+.xp-hi .hi-st{fill:none;stroke:var(--green);stroke-width:3;stroke-linecap:round}
+.xp-hi .hi-lf{fill:var(--green-soft);stroke:var(--green);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-hi .hi-lfg{animation:hi-in 1.2s .3s ease-out both;transform-box:fill-box;transform-origin:left bottom}
+}
+@keyframes hi-in{from{opacity:0;transform:scale(.7)}}</style><rect width="320" height="400" class="hi-bg"/><circle cx="160" cy="216" r="132" class="hi-c"/><path d="M150 96c-10 64 32 134 14 254" class="hi-g"/><rect width="34" height="18" x="132" y="104" class="hi-v" rx="8"/><rect width="36" height="19" x="130" y="128" class="hi-v" rx="8"/><rect width="38" height="19" x="131" y="153" class="hi-v" rx="8"/><rect width="40" height="20" x="135" y="178" class="hi-v" rx="9"/><rect width="42" height="21" x="140" y="204" class="hi-v" rx="9"/><rect width="44" height="22" x="145" y="231" class="hi-v" rx="10"/><rect width="46" height="23" x="147" y="259" class="hi-v" rx="10"/><rect width="48" height="24" x="146" y="288" class="hi-v" rx="11"/><rect width="48" height="24" x="142" y="318" class="hi-v" rx="11"/><path d="M149 104c1-18 9-32 25-42" class="hi-st"/><g class="hi-lfg"><path d="M174 62c22-32 66-34 78-24-6 34-46 48-78 24m0 0 54-18" class="hi-lf"/><path d="M150 88c-22-18-46-14-52-6 6 18 30 22 52 6m0 0-34-8" class="hi-lf"/></g></svg></div><!-- /build:img -->
+        <p><strong>hero-dr-sonal</strong> &middot; 4/5 &middot; <span class="sg-status" data-slot-status="hero-dr-sonal">status: see brand.json</span></p>
+      </li>
+      <li class="sg-slot sg-slot--small">
+        <!-- build:img dr-sonal-portrait --><picture class="slot slot--dr-sonal-portrait" style="--ratio: 1/1; --focus: 50% 35%">
+  <source type="image/avif" srcset="./brand/out/dr-sonal-portrait-180.avif?v=eddcebfd 180w" sizes="(min-width: 1024px) 40vw, 90vw">
+  <source type="image/webp" srcset="./brand/out/dr-sonal-portrait-180.webp?v=444a2c87 180w" sizes="(min-width: 1024px) 40vw, 90vw">
+  <img src="./brand/out/dr-sonal-portrait-180.jpg?v=4185f17d" srcset="./brand/out/dr-sonal-portrait-180.jpg?v=4185f17d 180w" sizes="(min-width: 1024px) 40vw, 90vw" width="180" height="180" alt="Dr. Sonal Khera Nagpal, founder and lead physiotherapist" loading="lazy" decoding="async">
+</picture><!-- /build:img -->
+        <p><strong>dr-sonal-portrait</strong> &middot; 1/1 &middot; <span class="sg-status" data-slot-status="dr-sonal-portrait">status: see brand.json</span>. Interim: a small face crop of the existing photo, so it is shown at avatar size (up to 220 px) until a real portrait is shot.</p>
+      </li>
+      <li class="sg-slot">
+        <!-- build:img clinic-reception --><!-- staging: slot clinic-reception has no photo yet and its fallback is none --><!-- /build:img -->
+        <p><strong>clinic-reception</strong> &middot; 16/10 &middot; <span class="sg-status" data-slot-status="clinic-reception">status: see brand.json</span></p>
+      </li>
+      <li class="sg-slot">
+        <!-- build:img clinic-exercise-room --><!-- staging: slot clinic-exercise-room has no photo yet and its fallback is none --><!-- /build:img -->
+        <p><strong>clinic-exercise-room</strong> &middot; 16/10 &middot; <span class="sg-status" data-slot-status="clinic-exercise-room">status: see brand.json</span></p>
+      </li>
+      <li class="sg-slot">
+        <!-- build:img clinic-treatment-room --><!-- staging: slot clinic-treatment-room has no photo yet and its fallback is none --><!-- /build:img -->
+        <p><strong>clinic-treatment-room</strong> &middot; 16/10 &middot; <span class="sg-status" data-slot-status="clinic-treatment-room">status: see brand.json</span></p>
+      </li>
+      <li class="sg-slot">
+        <!-- build:img clinic-entrance --><!-- staging: slot clinic-entrance has no photo yet and its fallback is none --><!-- /build:img -->
+        <p><strong>clinic-entrance</strong> &middot; 16/10 &middot; <span class="sg-status" data-slot-status="clinic-entrance">status: see brand.json</span>. Contact page, beside the address.</p>
+      </li>
+      <li class="sg-slot">
+        <!-- build:img team --><!-- staging: slot team has no photo yet and its fallback is none --><!-- /build:img -->
+        <p><strong>team</strong> &middot; 16/9 &middot; <span class="sg-status" data-slot-status="team">status: see brand.json</span></p>
+      </li>
+    </ul>
+    <p class="sg-label">Logo</p>
+    <div class="sg-row">
+      <img src="assets/logo-hero.webp" alt="Current logo" width="144" height="150">
+      <p class="field-hint">Logo status: <span class="sg-status" data-slot-status="@logo">status: see brand.json</span></p>
+    </div>
+  </div>
+</section>
+<script>
+  fetch('brand/brand.json').then((r) => r.json()).then((b) => {
+    document.querySelectorAll('[data-slot-status]').forEach((el) => {
+      const k = el.getAttribute('data-slot-status');
+      const s = k === '@logo' ? b.logo.status : (b.slots[k] || {}).status;
+      if (s) { el.textContent = s; el.setAttribute('data-status', s); }
+    });
+  }).catch(() => {});
+</script>
+
+<!-- Buttons -->
+<section class="section section--tint" aria-labelledby="sg-buttons">
+  <div class="container">
+    <div class="section-head"><h2 id="sg-buttons">Buttons</h2><p>One filled primary per view. WhatsApp is green, the gold accent carries navy text.</p></div>
+    <div class="sg-row">
+      <a href="#book" class="btn btn-primary">Book an assessment</a>
+      <a href="https://wa.me/917407446000" class="btn btn-whatsapp" target="_blank" rel="noopener">Ask on WhatsApp</a>
+      <a href="#main" class="btn btn-accent">Get directions</a>
+      <a href="#main" class="btn btn-ghost">Read more</a>
+      <a href="#main" class="btn btn-outline-dark">Legacy outline</a>
+      <a href="#main" class="btn btn-primary btn-sm">Small</a>
+      <button type="button" class="btn btn-primary" disabled>Disabled</button>
+    </div>
+    <p class="sg-label">On navy</p>
+    <div class="sg-dark section--navy sg-row">
+      <a href="#book" class="btn btn-primary">Primary on navy</a>
+      <a href="#main" class="btn btn-ghost">Ghost on navy</a>
+      <a href="#main" class="btn btn-accent">Accent on navy</a>
+    </div>
+    <p class="sg-label">Filter chips</p>
+    <div class="filter-chips" role="group" aria-label="Filter articles">
+      <button type="button" class="chip" aria-pressed="true">All</button>
+      <button type="button" class="chip" aria-pressed="false">Articles</button>
+      <button type="button" class="chip" aria-pressed="false">Workshops</button>
+    </div>
+  </div>
+</section>
+
+<!-- Body map + cards -->
+<section class="section" aria-labelledby="sg-map">
+  <div class="container">
+    <div class="section-head section-head--split"><h2 id="sg-map">Where does it hurt?</h2><p>Tap a region or pick from the list. Both lead to the same condition pages.</p></div>
+    <div class="body-map">
+      <svg viewBox="0 0 160 320" role="group" aria-label="Body map">
+        <circle cx="80" cy="34" r="22" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M80 56v120M48 84h64M48 84l-16 90M112 84l16 90M80 176l-26 130M80 176l26 130" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <a href="conditions/neck-pain/" aria-label="Neck pain"><circle class="region" cx="80" cy="66" r="10"/></a>
+        <a href="conditions/frozen-shoulder/" aria-label="Shoulder pain"><circle class="region" cx="48" cy="86" r="10"/></a>
+        <a href="conditions/back-pain/" aria-label="Back pain"><circle class="region" cx="80" cy="140" r="12"/></a>
+        <a href="conditions/sciatica/" aria-label="Sciatica, hip and leg pain"><circle class="region" cx="66" cy="200" r="10"/></a>
+        <a href="conditions/knee-pain-and-knee-replacement/" aria-label="Knee pain"><circle class="region" cx="96" cy="240" r="10"/></a>
+      </svg>
+      <ul class="body-map-list">
+        <li><a href="conditions/neck-pain/">Neck <span>Stiffness, desk posture, headaches</span></a></li>
+        <li><a href="conditions/frozen-shoulder/">Shoulder <span>Frozen shoulder, reaching pain</span></a></li>
+        <li><a href="conditions/back-pain/">Back <span>Lower back pain, long sitting</span></a></li>
+        <li><a href="conditions/sciatica/">Hip and leg <span>Sciatica, pain down the leg</span></a></li>
+        <li><a href="conditions/knee-pain-and-knee-replacement/">Knee <span>Osteoarthritis, after replacement</span></a></li>
+        <li><a href="conditions/stroke-recovery/">After a stroke <span>Walking, balance, daily tasks</span></a></li>
+      </ul>
+    </div>
+    <p class="sg-label">Cards</p>
+    <div class="card-grid">
+      <a class="card condition-card" href="conditions/back-pain/"><h3>Back pain</h3><p>Lower back pain from long sitting, lifting or a sudden strain.</p><span class="card-more">Read about back pain</span></a>
+      <div class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l2-8 4 16 2-8h6"/></svg></div><h3>Pain management</h3><p>Relief for persistent back and neck pain, sciatica and stiffness.</p></div>
+      <a class="article-card" href="articles.html"><span class="article-type">Article</span><h3>Your first physiotherapy visit</h3><p>What happens in the assessment and what to bring.</p><span class="article-meta">12 November 2026</span></a>
+    </div>
+    <p class="sg-label">Featured service (legacy markup)</p>
+    <div class="service-card service-featured">
+      <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></div>
+      <div><span class="specialty-badge">Our specialty</span><h3>Cardiopulmonary rehabilitation</h3><p>Rebuilding breathing capacity and endurance after heart or lung illness, surgery or an ICU stay.</p></div>
+    </div>
+    <p class="sg-label">Testimonial and specialist (rendered by booking.js)</p>
+    <div class="testimonials-grid">
+      <div class="testimonial-card"><span class="rating-stars" role="img" aria-label="Rated 5 of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="testimonial-who">Sample patient</span><span class="testimonial-when">Sample date</span></div>
+      <div class="service-card specialist-card"><span class="specialist-dept">Visiting specialist</span><h3>Sample name</h3><span class="specialist-quals">Sample qualifications</span><span class="specialist-hours">Sample hours</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Navy band with video and reels -->
+<section class="section section--navy" aria-labelledby="sg-cardio">
+  <div class="container split">
+    <div>
+      <div class="section-head">
+        <span class="section-eyebrow">Specialty</span>
+        <h2 id="sg-cardio">Breathing and heart rehabilitation</h2>
+        <p>Dr. Sonal's master's degree is in cardiopulmonary physiotherapy. <a href="services/">Read about the service</a>.</p>
+      </div>
+    </div>
+    <div>
+      <button type="button" class="video-tap" data-video="assets/video/missing-sample.webm" aria-label="Play a 20 second animation of healthy lungs" style="--ratio: 16/9">
+        <span class="video-play">Play clip</span>
+      </button>
+      <p class="video-credit">Anatomy from BodyParts3D, licensed CC BY-SA 2.1 JP.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sg-reels">
+  <div class="container">
+    <div class="section-head"><h2 id="sg-reels">Watch on Instagram</h2><p>General information, not a substitute for an assessment.</p></div>
+    <div class="reel-grid">
+      <article class="reel-card" data-reel="SAMPLE1"><div class="reel-thumb"><span>Sample reel</span></div><h3>Three desk stretches for a stiff neck</h3><div class="reel-actions"><button type="button" class="btn btn-ghost btn-sm reel-play" hidden>Play here</button><a class="btn btn-ghost btn-sm" href="https://www.instagram.com/shivwikholisticcare/" target="_blank" rel="noopener">Open on Instagram</a></div></article>
+      <article class="reel-card"><div class="reel-thumb"><span>Sample reel</span></div><h3>Breathing after a long illness</h3><div class="reel-actions"><a class="btn btn-ghost btn-sm" href="https://www.instagram.com/dr_breatheeasy/" target="_blank" rel="noopener">Open on Instagram</a></div></article>
+      <article class="reel-card"><div class="reel-thumb"><span>Sample reel</span></div><h3>Knee strength at home</h3><div class="reel-actions"><a class="btn btn-ghost btn-sm" href="https://www.instagram.com/shivwikholisticcare/" target="_blank" rel="noopener">Open on Instagram</a></div></article>
+      <article class="reel-card"><div class="reel-thumb"><span>Sample reel</span></div><h3>Getting up from the floor safely</h3><div class="reel-actions"><a class="btn btn-ghost btn-sm" href="https://www.instagram.com/shivwikholisticcare/" target="_blank" rel="noopener">Open on Instagram</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Steps -->
+<section class="section section--tint" aria-labelledby="sg-steps">
+  <div class="container">
+    <div class="section-head"><h2 id="sg-steps">How a visit works</h2><p>Sessions last <span class="owner-token">&#91;&#91;OWNER:SESSION_LENGTH]]</span>.</p></div>
+    <ol class="steps">
+      <li class="step"><h3 class="step-title">Book</h3><p>WhatsApp, call or use the form. We confirm a time the same day.</p></li>
+      <li class="step"><h3 class="step-title">Assessment</h3><p>History, movement tests and a clear explanation of what is going on.</p></li>
+      <li class="step"><h3 class="step-title">Treatment and home plan</h3><p>Hands-on care in the clinic, and exercises you can do at home.</p></li>
+      <li class="step"><h3 class="step-title">Review</h3><p>We check progress and change the plan as you improve.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Content page body (generated pages) -->
+<section class="hero hero--page" aria-labelledby="sg-content">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">&rsaquo;</span> Conditions <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Back pain</span></nav>
+    <span class="eyebrow">Condition</span>
+    <h2 id="sg-content" class="sg-as-h1">Physiotherapy for back pain</h2>
+  </div>
+</section>
+<div class="container page-layout">
+  <article class="article-body">
+    <div class="draft-banner">Draft for clinical review. Not yet checked by Dr. Sonal.</div>
+    <p class="lead-answer">Most lower back pain settles within weeks with movement, graded exercise and advice on daily activity. Physiotherapy finds what aggravates your pain, eases it with hands-on care, and builds a home plan so you can keep moving. <a href="#sg-faq">See common questions</a>.</p>
+    <nav class="toc" aria-label="On this page"><h2 class="toc-title">On this page</h2><ol><li><a href="#sg-causes">What causes lower back pain?</a></li><li><a href="#sg-rf">When to see a doctor first</a></li><li><a href="#sg-treat">How we treat it</a></li><li><a href="#sg-faq">Questions patients ask</a></li></ol></nav>
+    <h2 id="sg-causes">What causes lower back pain?</h2>
+    <p>Usually a mix of long sitting, sudden lifting and weak support muscles. Scans rarely change the first steps of care.</p>
+    <ul><li>Long hours at a desk or driving</li><li>Lifting with a bent, twisting back</li><li>Low activity after an injury</li></ul>
+    <aside class="red-flags" aria-labelledby="sg-rf"><h2 id="sg-rf">See a doctor first if</h2><ul><li>You have numbness around the groin or trouble passing urine</li><li>The pain follows a fall or accident</li><li>You also have fever or unexplained weight loss</li></ul></aside>
+    <figure class="explainer" data-explainer="sample">
+      <svg viewBox="0 0 400 180" role="img" aria-labelledby="sg-ex-t sg-ex-d">
+        <title id="sg-ex-t">Placeholder explainer</title>
+        <desc id="sg-ex-d">Three vertebrae with a disc between them; the disc gently expands to show load.</desc>
+        <g fill="none" stroke="currentColor" stroke-width="2.5">
+          <rect x="140" y="20" width="120" height="36" rx="10"/>
+          <rect x="140" y="124" width="120" height="36" rx="10"/>
+          <ellipse class="sg-pulse" cx="200" cy="90" rx="56" ry="16" stroke="var(--green)"/>
+        </g>
+        <path d="M290 90h70" stroke="var(--gold)" stroke-width="2"/>
+        <text x="296" y="80" fill="currentColor" font-size="14">Disc</text>
+      </svg>
+      <div class="explainer-controls"><button type="button" class="explainer-toggle" aria-pressed="false">Pause animation</button></div>
+      <figcaption class="explainer-caption">A disc sits between two vertebrae and spreads load. <span class="explainer-credit">Illustration: Shivwik Holistic Care (placeholder).</span></figcaption>
+    </figure>
+    <h2 id="sg-treat">How we treat it</h2>
+    <ol class="steps"><li class="step"><h3 class="step-title">Assessment</h3><p>We test movement and find what eases and aggravates your pain.</p></li><li class="step"><h3 class="step-title">Settle the pain</h3><p>Manual therapy and gentle movement in the first sessions.</p></li><li class="step"><h3 class="step-title">Build strength</h3><p>A short daily home plan that grows with you.</p></li></ol>
+    <section class="faq" aria-labelledby="sg-faq"><h2 id="sg-faq">Questions patients ask</h2>
+      <details class="faq-item"><summary>Do I need an X-ray or MRI first?</summary><p>Usually not. Your doctor or physiotherapist will tell you if a scan would change your care.</p></details>
+      <details class="faq-item"><summary>How many sessions will I need?</summary><p>It depends on the assessment. We will give you a plan after the first visit.</p></details>
+    </section>
+    <section class="hindi-summary" lang="hi" aria-labelledby="sg-hi"><h2 id="sg-hi">à¤¹à¤¿à¤‚à¤¦à¥€ à¤®à¥‡à¤‚</h2><p>à¤•à¤®à¤° à¤¦à¤°à¥à¤¦ à¤œà¤¼à¥à¤¯à¤¾à¤¦à¤¾à¤¤à¤° à¤•à¥à¤› à¤¹à¤«à¤¼à¥à¤¤à¥‹à¤‚ à¤®à¥‡à¤‚ à¤ à¥€à¤• à¤¹à¥‹ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤«à¤¼à¤¿à¤œà¤¼à¤¿à¤¯à¥‹à¤¥à¥‡à¤°à¥‡à¤ªà¥€ à¤¸à¥‡ à¤¦à¤°à¥à¤¦ à¤•à¤® à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° à¤˜à¤° à¤ªà¤° à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤µà¥à¤¯à¤¾à¤¯à¤¾à¤® à¤®à¤¿à¤²à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤</p></section>
+    <section class="related" aria-labelledby="sg-rel"><h2 id="sg-rel">Related</h2><div class="card-grid"><a class="card condition-card" href="conditions/sciatica/"><h3>Sciatica</h3><p>Pain that travels down the leg.</p></a><a class="card condition-card" href="conditions/neck-pain/"><h3>Neck pain</h3><p>Stiffness from desk work and phones.</p></a></div></section>
+    <section class="sources" aria-labelledby="sg-src"><h2 id="sg-src">Sources</h2><ol><li><a href="https://www.nhs.uk/conditions/back-pain/" rel="noopener">NHS: Back pain</a></li><li><a href="https://www.nice.org.uk/guidance/ng59" rel="noopener">NICE NG59: Low back pain and sciatica in over 16s</a></li></ol></section>
+    <div class="author-box">
+      <div class="slot slot--dr-sonal-portrait slot--fallback" style="--ratio: 1/1" role="img" aria-label="Portrait placeholder for Dr. Sonal Khera Nagpal"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="32" cy="26" r="10"/><path d="M14 54c3-10 10-14 18-14s15 4 18 14"/></svg></div>
+      <p class="article-review">Reviewed by Dr. Sonal Khera Nagpal, MPT (Cardiopulmonary). Last reviewed <time datetime="2026-11-16">16 November 2026</time>.</p>
+    </div>
+    <div class="cta-row">
+      <a href="#book" class="btn btn-primary">Book an assessment</a>
+      <a href="https://wa.me/917407446000" class="btn btn-whatsapp" target="_blank" rel="noopener" data-event="click_whatsapp" data-pos="content">Ask on WhatsApp</a>
+    </div>
+    <p class="article-note">This page is general information and is not a substitute for a medical assessment. If your symptoms are severe, sudden or getting worse, please see a doctor.</p>
+  </article>
+</div>
+
+<!-- Booking form -->
+<section class="section section--tint" id="book" aria-labelledby="sg-book">
+  <div class="container split">
+    <div class="section-head">
+      <h2 id="sg-book">Request an appointment</h2>
+      <p>We confirm your time on WhatsApp. Parking: <span class="owner-token">&#91;&#91;OWNER:PARKING_LANDMARK]]</span></p>
+    </div>
+    <form class="booking-form" novalidate aria-labelledby="sg-book">
+      <div class="form-msg success" role="status">Thank you. We will confirm your appointment on WhatsApp.</div>
+      <div class="form-msg error" role="alert">That code did not match. Check the message and try again.</div>
+      <div class="field"><label for="sg-name">Full name</label><input type="text" id="sg-name" name="name" autocomplete="name"></div>
+      <div class="field">
+        <label for="sg-phone">WhatsApp or phone number</label>
+        <div class="input-row"><input type="tel" id="sg-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="98765 43210"><button type="button" class="btn btn-outline-dark">Send code</button></div>
+        <span class="field-hint">We send a 6-digit code to this number on WhatsApp.</span>
+      </div>
+      <div class="field"><label for="sg-service">Service</label><select id="sg-service" name="service"><option>Back and neck pain</option><option>Cardiopulmonary rehabilitation</option></select></div>
+      <div class="field"><label for="sg-date">Preferred date</label><input type="date" id="sg-date" name="date"></div>
+      <div class="field"><label for="sg-notes">Notes (optional)</label><textarea id="sg-notes" name="notes" rows="3"></textarea></div>
+      <input type="text" name="honeypot" class="hp-field" tabindex="-1" autocomplete="off" aria-label="Leave this field empty" aria-hidden="true">
+      <button type="submit" class="btn btn-primary">Send request</button>
+      <p class="form-consent">By sending a request you agree to be contacted on WhatsApp about your appointment, as described in our <a href="privacy.html">Privacy &amp; Terms</a>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- Contact band -->
+<section class="contact-band" aria-labelledby="sg-visit">
+  <div class="container">
+    <div class="contact-info">
+      <h2 id="sg-visit">Visit the clinic</h2>
+      <div class="contact-row"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>182, Ambica Vihar, Paschim Vihar, New Delhi 110087</span></div>
+      <div class="contact-row"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span data-live-hours>Mon to Fri: 9:30 AM to 1:00 PM and 4:00 PM to 6:00 PM<br>Saturday: 10:30 AM to 12:30 PM. Sunday: closed</span></div>
+      <div class="hero-actions"><a href="https://maps.app.goo.gl/LDN7qMHyddyL3egG9" class="btn btn-accent" target="_blank" rel="noopener">Get directions</a><a href="tel:+917407446000" class="btn btn-ghost">Call&nbsp;the&nbsp;clinic</a></div>
+    </div>
+    <div class="map-embed" data-map-src="https://www.google.com/maps?q=Shivwik+Holistic+Care+182+Ambica+Vihar+Paschim+Vihar&amp;output=embed" data-map-title="Map of Shivwik Holistic Care">
+      <button type="button" class="map-load"><span>The map loads from Google only when you ask for it.</span><strong>Show map</strong></button>
+    </div>
+  </div>
+</section>
+
+<!-- Notices and states -->
+<section class="section" aria-labelledby="sg-notices">
+  <div class="container">
+    <div class="section-head"><h2 id="sg-notices">Notices and states</h2></div>
+    <p class="sg-label">Consent banner (static specimen; analytics.js creates the real one)</p>
+    <section class="consent-banner consent-banner--static" aria-label="Analytics choice specimen"><p>May we count your visit with Google Analytics? We never send your name, phone number or anything you type. <a href="privacy.html#cookies">Details</a></p><div><button type="button" class="btn btn-primary">Accept</button><button type="button" class="btn btn-outline-dark">Decline</button></div></section>
+    <p class="sg-label">Owner token (staging only; the production build fails while one remains)</p>
+    <p>Fees: <span class="owner-token">&#91;&#91;OWNER:FEES]]</span>. Home visits cover <span class="owner-token">&#91;&#91;OWNER:HOME_VISIT_AREAS]]</span>.</p>
+    <p class="sg-label">Open mobile menu (specimen)</p>
+    <div class="sg-frame"><nav class="site-nav open" aria-label="Menu specimen"><a href="./">Home</a>Conditions<a href="services.html">Services</a><a href="about.html" aria-current="page">About</a><a href="articles.html">Articles</a><a href="contact.html">Contact</a></nav></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true"><symbol id="sg-ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H7zm5 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM17.3 5.5a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></symbol></svg>
+  <div class="container footer-grid">
+    <section class="footer-col footer-col--clinic" aria-labelledby="ft-clinic">
+      <h2 id="ft-clinic" class="footer-title">Shivwik Holistic Care</h2>
+      <address>182, Ambica Vihar, Paschim Vihar,<br>New Delhi 110087</address>
+      <p><a href="tel:+917407446000" data-event="click_call" data-pos="footer">+91&nbsp;74074&nbsp;46000</a></p>
+      <p class="footer-hours" data-live-hours>Mon&ndash;Fri: 9:30 AM&ndash;1:00 PM &middot; 4:00 PM&ndash;6:00 PM<br>Saturday: 10:30 AM&ndash;12:30 PM &middot; Sunday: Closed</p>
+      <p><a href="https://maps.app.goo.gl/LDN7qMHyddyL3egG9" target="_blank" rel="noopener">Get directions</a></p>
+    </section>
+    <nav class="footer-col" aria-labelledby="ft-conditions">
+      <h2 id="ft-conditions" class="footer-title">Conditions</h2>
+      <ul><li><a href="conditions/back-pain/">Back pain</a></li><li><a href="conditions/neck-pain/">Neck pain</a></li><li><a href="conditions/sciatica/">Sciatica</a></li><li><a href="conditions/frozen-shoulder/">Frozen shoulder</a></li><li><a href="conditions/">All conditions</a></li></ul>
+    </nav>
+    <nav class="footer-col" aria-labelledby="ft-services">
+      <h2 id="ft-services" class="footer-title">Services</h2>
+      <ul><li><a href="services.html">All services</a></li><li><a href="faq/">Questions patients ask</a></li></ul>
+    </nav>
+    <section class="footer-col" aria-labelledby="ft-follow">
+      <h2 id="ft-follow" class="footer-title">Follow</h2>
+      <ul class="social-links">
+        <li><a href="https://www.instagram.com/shivwikholisticcare/" target="_blank" rel="noopener" aria-label="Shivwik Holistic Care on Instagram"><svg class="ig-glyph" aria-hidden="true" width="20" height="20"><use href="#sg-ig"/></svg><span>@shivwikholisticcare</span></a></li>
+        <li><a href="https://www.instagram.com/dr_breatheeasy/" target="_blank" rel="noopener" aria-label="Dr. Sonal Khera Nagpal on Instagram"><svg class="ig-glyph" aria-hidden="true" width="20" height="20"><use href="#sg-ig"/></svg><span>@dr_breatheeasy</span></a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="container footer-base">
+    <p>&copy; 2026 Shivwik Holistic Care &middot; <a href="privacy.html">Privacy &amp; Terms</a></p>
+    <p>Information on this site is general and is not a substitute for an assessment.</p>
+  </div>
+</footer>
+
+<nav class="mobile-cta-bar" aria-label="Quick contact">
+  <a href="tel:+917407446000" class="mobile-cta mobile-cta--call" data-event="click_call" data-pos="mobile-bar">Call</a>
+  <a href="https://wa.me/917407446000" class="mobile-cta mobile-cta--whatsapp" target="_blank" rel="noopener" data-event="click_whatsapp" data-pos="mobile-bar">WhatsApp</a>
+  <a href="#book" class="mobile-cta mobile-cta--book">Book</a>
+</nav>
+<a class="sticky-book" href="#book" hidden>Book for back pain</a>
+<a href="https://wa.me/917407446000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with Shivwik Holistic Care on WhatsApp" data-event="click_whatsapp" data-pos="float">
+  <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0012.04 2zm5.8 14.08c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.26-3.41-.71-2.89-1.17-4.75-4.12-4.9-4.31-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36h.55c.18 0 .42-.03.64.49.24.55.81 1.9.88 2.04.07.14.11.31.02.5-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.28-.12.55.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.7-.81.88-1.09.18-.28.36-.23.6-.14.24.09 1.54.73 1.8.86.26.14.44.2.5.31.06.11.06.63-.18 1.32z"/></svg>
+</a>
+
+<!-- Only site.js: booking.js would call Supabase and bind this specimen form; analytics.js would show the banner and beacon. -->
+<script src="js/site.js" defer></script>
+</body>
+</html>

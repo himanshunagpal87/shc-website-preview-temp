@@ -1,0 +1,27 @@
+/* GENERATED from brand/brand.json by tools/build.mjs. Do not edit by hand.
+   (Hand-seeded by the coordinator on 4 Dec so WP1 can work before WP2 generates it; WP2 must produce byte-identical output.) */
+@font-face { font-family: "Fraunces"; src: url("../brand/fonts/fraunces-latin-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; src: url("../brand/fonts/inter-latin-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+20B9, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; src: url("../brand/fonts/inter-latin-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+20B9, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("../brand/fonts/noto-sans-devanagari-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("../brand/fonts/noto-sans-devanagari-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+:root {
+  --navy: #182648;
+  --navy-deep: #101a33;
+  --green: #337951;
+  --green-soft: #e6f1ea;
+  --gold: #AC9266;
+  --gold-soft: #f3ece0;
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --text: #1b2333;
+  --text-soft: #56607a;
+  --border: #e4dfd5;
+  --danger: #a3312c;
+  --on-dark: #ffffff;
+  --whatsapp: #25D366;
+  --font-heading: "Fraunces", Georgia, 'Times New Roman', serif;
+  --font-body: "Inter", system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", 'Nirmala UI', 'Mangal', sans-serif;
+  --logo-height: 48px;
+}

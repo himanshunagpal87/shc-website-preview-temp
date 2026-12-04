@@ -1,0 +1,11 @@
+{
+  "note": "Written by tools/build.mjs from website_featured_reels; kept as is when the fetch fails. Do not edit by hand.",
+  "reels": [
+    {
+      "permalink": "https://www.instagram.com/reel/Df-GWlooDWD/",
+      "account": "dr",
+      "hook": "Clearing phlegm: huff, don't force a cough",
+      "topic": "breathing"
+    }
+  ]
+}

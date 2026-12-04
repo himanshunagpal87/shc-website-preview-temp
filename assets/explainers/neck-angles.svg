@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="na-t na-d" class="xp xp-na" role="img" viewBox="0 0 320 292"><title id="na-t">Head position and neck effort</title><desc id="na-d">Three simple side views of the head and neck. Upright: the head is balanced over the shoulders and the neck muscles do less work. Tipped 30 degrees forward: the neck muscles work harder. Tipped 60 degrees forward: the neck muscles work much harder to hold the head up. Illustration only, not to scale.</desc><style>.xp-na text{font-family:var(--font-body,sans-serif);font-size:12px;fill:var(--text-soft)}
+.xp-na .na-t{letter-spacing:-.02em}
+.xp-na .na-h{font-size:14px;font-weight:600;fill:var(--navy)}
+.xp-na .na-panel{fill:var(--surface);stroke:var(--border);stroke-width:1.5}
+.xp-na .na-body{fill:var(--green-soft);stroke:var(--text-soft);stroke-width:2}
+.xp-na .na-neck-o{fill:none;stroke:var(--text-soft);stroke-width:14;stroke-linecap:round}
+.xp-na .na-neck-f{fill:none;stroke:var(--green-soft);stroke-width:10;stroke-linecap:round}
+.xp-na .na-ref{fill:none;stroke:var(--text-soft);stroke-width:1.2;stroke-dasharray:3 4}
+.xp-na .na-arc{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-na .na-t2{animation:na-r2 1.2s .3s ease-in-out both;transform-origin:146px 150px}
+.is-in .xp-na .na-t3{animation:na-r3 1.6s .3s ease-in-out both;transform-origin:252px 150px}
+.is-in .xp-na .na-arc{animation:na-f .4s 1.8s ease-out both}
+}
+@keyframes na-r2{from{transform:rotate(-30deg)}}
+@keyframes na-r3{from{transform:rotate(-60deg)}}
+@keyframes na-f{from{opacity:0}}</style><rect width="102" height="266" x="2" y="2" class="na-panel" rx="10"/><rect width="102" height="266" x="109" y="2" class="na-panel" rx="10"/><rect width="102" height="266" x="216" y="2" class="na-panel" rx="10"/><path d="M40 150V36m106 114V36m106 114V36" class="na-ref"/><rect width="40" height="68" x="20" y="146" class="na-body" rx="14"/><rect width="40" height="68" x="126" y="146" class="na-body" rx="14"/><rect width="40" height="68" x="232" y="146" class="na-body" rx="14"/><g><path d="M40 150v-35" class="na-neck-o"/><path d="M40 152v-37" class="na-neck-f"/><circle cx="40" cy="98" r="17" class="na-body"/></g><g class="na-t2"><path d="m146 150 17.5-30.3" class="na-neck-o"/><path d="m146 152 17.5-32.3" class="na-neck-f"/><circle cx="172" cy="105" r="17" class="na-body"/></g><g class="na-t3"><path d="m252 150 30.3-17.5" class="na-neck-o"/><path d="m252 152 30.3-19.5" class="na-neck-f"/><circle cx="297" cy="124" r="17" class="na-body"/></g><path d="M146 120a30 30 0 0 1 15 4m91-4a30 30 0 0 1 26 15" class="na-arc"/><text x="53" y="236" class="na-h" text-anchor="middle">Upright</text><text x="53" y="254" text-anchor="middle">less effort</text><text x="160" y="236" class="na-h" text-anchor="middle">30° forward</text><text x="160" y="254" text-anchor="middle">more effort</text><text x="267" y="236" class="na-h" text-anchor="middle">60° forward</text><text x="267" y="254" class="na-t" text-anchor="middle">much more effort</text><text x="160" y="286" text-anchor="middle">Illustration only, not to scale</text></svg>

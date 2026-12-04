@@ -1,0 +1,59 @@
+/* WP14 3D figures (renders from the clinic 3D kit). Loaded only on pages that show one. Brand tokens only, no colour values. */
+.f3d-stage { position: relative; aspect-ratio: var(--ar); border-radius: var(--radius); overflow: hidden; background: radial-gradient(120% 90% at 50% 30%, color-mix(in srgb, var(--navy) 88%, var(--on-dark)), var(--navy) 55%, var(--navy-deep)); container-type: inline-size; }
+figure.f3d > .f3d-stage { max-width: min(100%, calc(80vh * var(--arn, 1))); margin-inline: auto; }
+.f3d-stage picture, .f3d-img { display: block; width: 100%; height: 100%; }
+.f3d-img { object-fit: contain; }
+/* The overlay SVG and the % labels share the stage box exactly (site.css gives .explainer svg a max-width and auto height: not here). */
+.explainer .f3d-stage > svg.f3d-lines, .f3d-stage > svg.f3d-lines { position: absolute; inset: 0; width: 100%; max-width: none; height: 100%; margin: 0; pointer-events: none; }
+.f3d-lead { stroke: var(--gold); stroke-width: 3; opacity: .9; }
+.f3d-arrow { stroke: var(--on-dark); stroke-width: 12; stroke-linecap: round; fill: none; }
+.f3d-arrow--in { stroke: var(--green-soft); }
+.f3d-arrow--out { stroke: var(--gold); }
+.f3d-head--a path { fill: var(--on-dark); } .f3d-head--in path { fill: var(--green-soft); } .f3d-head--out path { fill: var(--gold); }
+.f3d-arrow--bold { stroke-width: 26; }
+.f3d-icon { fill: none; stroke: var(--on-dark); stroke-width: 12; stroke-linecap: round; }
+.f3d-icon-arc { stroke: var(--gold); stroke-width: 22; }
+.f3d-icon--puff { stroke: var(--gold); fill: color-mix(in srgb, var(--gold) 30%, transparent); }
+.f3d-guide { stroke: var(--on-dark); stroke-width: 6; stroke-dasharray: 10 8; opacity: .7; }
+.f3d-dot { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--navy-deep) 60%, transparent); font-size: 0; color: var(--navy-deep); }
+.f3d-lab { position: absolute; max-width: 36%; transform: translate(0, -50%); padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, var(--navy-deep) 72%, transparent); color: var(--on-dark); font-size: clamp(.75rem, 2.3cqi, .9375rem); font-weight: 600; line-height: 1.25; }
+.f3d-lab small { display: block; font-size: .85em; font-weight: 400; opacity: .9; }
+.f3d-lab--l { transform: translate(-100%, -50%); text-align: right; }
+.f3d-lab--c { transform: translate(-50%, -50%); text-align: center; }
+.f3d-lab--tag { background: none; font-weight: 400; opacity: .9; }
+.f3d-key { margin: var(--space-3) 0 0; padding-inline-start: 1.5em; font-size: var(--fs-sm); color: var(--text); }
+.f3d-key:not(.f3d-key--always) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.f3d-stage--numbered .f3d-dot, .f3d-numbers .f3d-dot { width: 24px; height: 24px; margin: -12px 0 0 -12px; font-size: .8125rem; font-weight: 700; line-height: 24px; text-align: center; }
+.f3d-grid { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: var(--space-4); }
+.f3d-cap { margin-block-start: var(--space-2); font-size: var(--fs-sm); color: var(--text-soft); line-height: 1.45; }
+.f3d-cap p { margin: 0; }
+.f3d-cap .f3d-h { color: var(--navy); font-weight: 600; font-size: 1rem; }
+.f3d-step { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; margin-inline-end: .4em; border-radius: 50%; background: var(--navy); color: var(--on-dark); font-size: .8125rem; }
+.f3d-time { position: relative; margin: var(--space-3) 0 0; border-top: 2px solid var(--gold); text-align: end; font-size: var(--fs-sm); color: var(--text-soft); }
+.f3d-time::after { content: ""; position: absolute; top: -7px; right: -2px; border: 6px solid transparent; border-left: 10px solid var(--gold); }
+.f3d-bar { display: flex; gap: 4px; margin-block-start: var(--space-4); }
+.f3d-seg { border-radius: 8px; padding: var(--space-2); color: var(--navy); background: var(--green-soft); }
+.f3d-seg--b { background: var(--gold-soft); }
+.f3d-seg-l { display: block; font-weight: 600; font-size: var(--fs-sm); }
+.f3d-seg-n { display: flex; justify-content: space-around; font-size: var(--fs-sm); }
+.f3d-note { margin: var(--space-2) 0 0; font-size: var(--fs-sm); color: var(--text); }
+@media (max-width: 559px) {
+  .f3d-grid { grid-template-columns: repeat(min(var(--cols), 2), minmax(0, 1fr)); }
+  .f3d-lab:not(.f3d-lab--tag), .f3d-lead { display: none; }
+  .f3d-stage .f3d-dot { width: 18px; height: 18px; margin: -9px 0 0 -9px; font-size: .6875rem; font-weight: 700; line-height: 18px; text-align: center; }
+  .f3d-key { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: normal; }
+}
+@media (forced-colors: active) { .f3d-lab, .f3d-dot { forced-color-adjust: auto; border: 1px solid CanvasText; } }
+/* Home body map: tappable areas over the 3D figure (links are real text; the list below the figure has the same links) */
+.f3d-spot { position: absolute; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px; transform: translate(-16px, -50%); color: var(--on-dark); font-weight: 600; font-size: clamp(.8125rem, 3cqi, 1rem); text-decoration: none; }
+.f3d-spot--l { flex-direction: row-reverse; transform: translate(calc(-100% + 16px), -50%); }
+.f3d-spot-dot { flex: none; width: 16px; height: 16px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 35%, transparent); }
+.f3d-spot-t { padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, var(--navy-deep) 72%, transparent); }
+.f3d-spot:hover .f3d-spot-t, .f3d-spot:focus-visible .f3d-spot-t { text-decoration: underline; }
+.f3d-spot:hover .f3d-spot-dot, .f3d-spot:focus-visible .f3d-spot-dot { background: var(--on-dark); }
+.f3d-spot:focus-visible { outline: 3px solid var(--on-dark); outline-offset: 2px; border-radius: 8px; box-shadow: 0 0 0 7px var(--navy-deep); }
+@media (max-width: 559px) { .f3d-spot-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } .f3d-spot, .f3d-spot--l { width: 44px; justify-content: center; transform: translate(-50%, -50%); } }
+@media print { .f3d-stage { print-color-adjust: exact; } }
+.f3d-mapfig { margin: 0; width: 100%; max-width: 26rem; justify-self: center; }
+.f3d-mapfig figcaption { margin-block-start: var(--space-2); font-size: var(--fs-xs); color: var(--text-soft); }
+.f3d .explainer-caption { max-width: none; margin-inline: 0; }

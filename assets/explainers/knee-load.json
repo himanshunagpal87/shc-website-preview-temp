@@ -1,0 +1,90 @@
+{
+  "title": "The knee and the muscles that share its load",
+  "desc": "A simple side view of the leg, front on the left. Body weight passes down through the thigh bone to the shin bone at the knee joint. The kneecap sits at the front. The front thigh muscles (quadriceps), the back thigh muscles (hamstrings) and the calf muscles cross the knee and help support and control it.",
+  "caption": "The muscles around the knee help support and control it, which is why strengthening them is part of knee rehab.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "kitGaps": "The kit has no hamstring muscles: the \"Back thigh (hamstrings)\" label points at the back of the thigh, where they lie, but they are not drawn.",
+    "panels": [
+      {
+        "src": "knee-load",
+        "labels": [
+          {
+            "t": "Body weight",
+            "lx": 62,
+            "ly": 4,
+            "side": "r"
+          },
+          {
+            "t": "Front thigh",
+            "sub": "(quadriceps)",
+            "x": 46.6,
+            "y": 38.7,
+            "lx": 30,
+            "ly": 31,
+            "side": "l"
+          },
+          {
+            "t": "Thigh bone",
+            "x": 54.6,
+            "y": 36,
+            "lx": 72,
+            "ly": 24,
+            "side": "r"
+          },
+          {
+            "t": "Back thigh",
+            "sub": "(hamstrings)",
+            "x": 62.1,
+            "y": 36,
+            "lx": 72,
+            "ly": 37,
+            "side": "r"
+          },
+          {
+            "t": "Kneecap",
+            "x": 46.4,
+            "y": 53.7,
+            "lx": 30,
+            "ly": 47,
+            "side": "l"
+          },
+          {
+            "t": "Knee joint",
+            "x": 52.2,
+            "y": 54.3,
+            "lx": 72,
+            "ly": 49,
+            "side": "r"
+          },
+          {
+            "t": "Calf muscles",
+            "x": 57.3,
+            "y": 61.6,
+            "lx": 72,
+            "ly": 60,
+            "side": "r"
+          },
+          {
+            "t": "Shin bone",
+            "x": 52.8,
+            "y": 71.8,
+            "lx": 30,
+            "ly": 68,
+            "side": "l"
+          }
+        ],
+        "arrows": [
+          {
+            "x1": 57,
+            "y1": 3,
+            "x2": 57,
+            "y2": 16
+          }
+        ]
+      }
+    ]
+  }
+}

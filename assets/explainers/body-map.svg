@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="bm-t bm-d" class="xp xp-bm" role="img" viewBox="0 0 320 444"><title id="bm-t">Where does it hurt? Body map</title><desc id="bm-d">A simple front-view outline of a person with eight labelled areas you can tap: neck, shoulder, elbow, chest and breathing, back, hip and leg (sciatica), knee, and ankle and heel. Each area links to the page about that problem.</desc><style>.xp-bm text{font-family:var(--font-body,sans-serif);font-size:14px;font-weight:600;fill:var(--navy)}
+.xp-bm .bm-sub{font-size:12px;font-weight:400;fill:var(--text-soft)}
+.xp-bm .bm-note{font-size:12px;font-weight:400;fill:var(--text-soft)}
+.xp-bm .bm-ol{fill:none;stroke:var(--text-soft);stroke-linecap:round;stroke-linejoin:round}
+.xp-bm .bm-fl{fill:none;stroke:var(--green-soft);stroke-linecap:round;stroke-linejoin:round}
+.xp-bm .bm-core-o{fill:var(--text-soft);stroke:var(--text-soft);stroke-width:3;stroke-linejoin:round}
+.xp-bm .bm-core-f{fill:var(--green-soft)}
+.xp-bm .bm-hit{fill:none;stroke:none;pointer-events:all}
+.xp-bm .bm-lead{stroke:var(--gold);stroke-width:1.5;fill:none}
+.xp-bm .bm-dot{fill:var(--surface);stroke:var(--green);stroke-width:3}
+.xp-bm a{cursor:pointer}
+.xp-bm a:focus{outline:none}
+.xp-bm a:hover .bm-dot,.xp-bm a:focus .bm-dot{fill:var(--green)}
+.xp-bm a:hover .bm-lab,.xp-bm a:focus .bm-lab{text-decoration:underline}
+.xp-bm a:focus-visible .bm-hit{fill:var(--green-soft);stroke:var(--navy);stroke-width:3}
+.xp-bm a:focus-visible .bm-dot{fill:var(--navy)}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-bm .bm-r{animation:bm-in .45s ease-out both}
+.is-in .xp-bm .bm-r:nth-of-type(2){animation-delay:.07s}
+.is-in .xp-bm .bm-r:nth-of-type(3){animation-delay:.14s}
+.is-in .xp-bm .bm-r:nth-of-type(4){animation-delay:.21s}
+.is-in .xp-bm .bm-r:nth-of-type(5){animation-delay:.28s}
+.is-in .xp-bm .bm-r:nth-of-type(6){animation-delay:.35s}
+.is-in .xp-bm .bm-r:nth-of-type(7){animation-delay:.42s}
+.is-in .xp-bm .bm-r:nth-of-type(8){animation-delay:.49s}
+}
+@keyframes bm-in{from{opacity:0;transform:translateY(6px)}}</style><g aria-hidden="true"><circle cx="160" cy="36" r="22.5" class="bm-core-o"/><path stroke-width="19" d="M160 56v28m-38 6-14 68-7 66m97-134 14 68 7 66" class="bm-ol"/><path stroke-width="25" d="m146 222-4 96-2 80m34-176 4 96 2 80" class="bm-ol"/><path stroke-width="13" d="m138 404-12 6m56-6 12 6" class="bm-ol"/><path d="M124 80q36-8 72 0 10 4 8 20l-8 70q-2 26 0 58h-72q2-32 0-58l-8-70q-2-16 8-20Z" class="bm-core-o"/><circle cx="160" cy="36" r="21" class="bm-core-f"/><path stroke-width="16" d="M160 56v28m-38 6-14 68-7 66m97-134 14 68 7 66" class="bm-fl"/><path stroke-width="22" d="m146 222-4 96-2 80m34-176 4 96 2 80" class="bm-fl"/><path stroke-width="10" d="m138 404-12 6m56-6 12 6" class="bm-fl"/><path d="M124 80q36-8 72 0 10 4 8 20l-8 70q-2 26 0 58h-72q2-32 0-58l-8-70q-2-16 8-20" class="bm-core-f"/></g><g><a aria-label="Neck pain" class="bm-r" href="/conditions/neck-pain/">
+<rect width="170" height="44" x="2" y="48" class="bm-hit" rx="8"/>
+<path d="M48 70h103" class="bm-lead"/>
+<circle cx="160" cy="70" r="7" class="bm-dot"/>
+<text x="8" y="75" class="bm-lab">Neck</text>
+</a><a aria-label="Shoulder pain and frozen shoulder" class="bm-r" href="/conditions/frozen-shoulder/">
+<rect width="134" height="44" x="2" y="93" class="bm-hit" rx="8"/>
+<path d="m74 113 43-17" class="bm-lead"/>
+<circle cx="124" cy="93" r="7" class="bm-dot"/>
+<text x="8" y="118" class="bm-lab">Shoulder</text>
+</a><a aria-label="Elbow pain and tennis elbow" class="bm-r" href="/conditions/tennis-elbow/">
+<rect width="118" height="44" x="2" y="138" class="bm-hit" rx="8"/>
+<path d="M54 160h46" class="bm-lead"/>
+<circle cx="108" cy="160" r="7" class="bm-dot"/>
+<text x="8" y="165" class="bm-lab">Elbow</text>
+</a><a aria-label="Hip and leg pain, sciatica" class="bm-r" href="/conditions/sciatica/">
+<rect width="153" height="52" x="2" y="236" class="bm-hit" rx="8"/>
+<path d="m90 256 46 6" class="bm-lead"/>
+<circle cx="143" cy="262" r="7" class="bm-dot"/>
+<text x="8" y="261" class="bm-lab">Hip and leg</text>
+<text x="8" y="277" class="bm-sub">(sciatica)</text>
+</a><a aria-label="Ankle and heel pain" class="bm-r" href="/conditions/heel-pain-plantar-fasciitis/">
+<rect width="150" height="44" x="2" y="378" class="bm-hit" rx="8"/>
+<path d="M108 399h24" class="bm-lead"/>
+<circle cx="140" cy="399" r="7" class="bm-dot"/>
+<text x="8" y="404" class="bm-lab">Ankle, heel</text>
+</a><a aria-label="Chest and breathing problems" class="bm-r" href="/services/cardiopulmonary-rehabilitation/">
+<rect width="154" height="46" x="164" y="100" class="bm-hit" rx="8"/>
+<path d="M182 122h62" class="bm-lead"/>
+<circle cx="174" cy="122" r="7" class="bm-dot"/>
+<text x="312" y="118" class="bm-lab" text-anchor="end">Chest and</text>
+<text x="312" y="135" class="bm-lab" text-anchor="end">breathing</text>
+</a><a aria-label="Back pain" class="bm-r" href="/conditions/back-pain/">
+<rect width="132" height="46" x="186" y="170" class="bm-hit" rx="8"/>
+<path d="M204 190h66" class="bm-lead"/>
+<circle cx="196" cy="190" r="7" class="bm-dot"/>
+<text x="312" y="195" class="bm-lab" text-anchor="end">Back</text>
+<text x="312" y="211" class="bm-sub" text-anchor="end">(lower back)</text>
+</a><a aria-label="Knee pain" class="bm-r" href="/conditions/knee-pain-and-knee-replacement/">
+<rect width="151" height="44" x="167" y="296" class="bm-hit" rx="8"/>
+<path d="M187 318h85" class="bm-lead"/>
+<circle cx="179" cy="318" r="7" class="bm-dot"/>
+<text x="312" y="323" class="bm-lab" text-anchor="end">Knee</text>
+</a></g><text x="160" y="438" class="bm-note" text-anchor="middle">Tap an area to read more</text></svg>

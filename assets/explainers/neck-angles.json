@@ -1,0 +1,40 @@
+{
+  "title": "Head position and neck effort",
+  "desc": "Three simple side views of the head and neck. Upright: the head is balanced over the shoulders and the neck muscles do less work. Tipped 30 degrees forward: the neck muscles work harder. Tipped 60 degrees forward: the neck muscles work much harder to hold the head up. Illustration only, not to scale.",
+  "caption": "The further the head tips forward, the harder the neck muscles work to hold it up. Illustration only, not to scale.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "kitGaps": "The kit has no skull, no cervical vertebrae below C2 and no neck muscles: the glowing band at the back of the neck stands for the neck muscles working; its strength is illustrative.",
+    "notes": [
+      "Illustration only, not to scale"
+    ],
+    "panels": [
+      {
+        "src": "neck-angles-1",
+        "heading": "Upright",
+        "text": [
+          "less effort"
+        ],
+        "alt": "Side view of a see-through figure with the head balanced upright over the shoulders; the back of the neck is barely highlighted."
+      },
+      {
+        "src": "neck-angles-2",
+        "heading": "30° forward",
+        "text": [
+          "more effort"
+        ],
+        "alt": "The same figure with the head tipped about 30 degrees forward; the back of the neck glows more."
+      },
+      {
+        "src": "neck-angles-3",
+        "heading": "60° forward",
+        "text": [
+          "much more effort"
+        ],
+        "alt": "The same figure with the head tipped about 60 degrees forward; the back of the neck glows strongly."
+      }
+    ]
+  }
+}

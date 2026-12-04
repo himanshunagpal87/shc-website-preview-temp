@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="rp-t rp-d" class="xp xp-rp" role="img" viewBox="0 0 320 384"><title id="rp-t">The four phases of rehab after an injury</title><desc id="rp-d">Four rising steps. 1 Protect: calm pain and swelling and let the injury heal. 2 Restore movement: gentle exercises to get moving again. 3 Build strength: gradually harder exercises. 4 Return to activity: back to work, sport and daily life. The phases overlap, and you move on when your body is ready, not by the calendar.</desc><style>.xp-rp text{font-family:var(--font-body,sans-serif);font-size:13px;fill:var(--text-soft)}
+.xp-rp .rp-h{font-size:15px;font-weight:600;fill:var(--navy)}
+.xp-rp .rp-n{font-size:15px;font-weight:600;fill:var(--surface)}
+.xp-rp .rp-nd{font-size:15px;font-weight:600;fill:var(--navy)}
+.xp-rp .rp-1{fill:var(--green-soft);stroke:var(--green);stroke-width:1.5}
+.xp-rp .rp-2{fill:var(--gold)}
+.xp-rp .rp-3{fill:var(--green)}
+.xp-rp .rp-4{fill:var(--navy)}
+.xp-rp .rp-ar{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-rp .rp-b{animation:rp-up .5s ease-out both;transform-box:fill-box;transform-origin:bottom}
+.is-in .xp-rp .rp-b:nth-of-type(2){animation-delay:.2s}
+.is-in .xp-rp .rp-b:nth-of-type(3){animation-delay:.4s}
+.is-in .xp-rp .rp-b:nth-of-type(4){animation-delay:.6s}
+}
+@keyframes rp-up{from{transform:scaleY(0)}}</style><path d="M18 22 280 8m-10-5 10 5-8 7" class="rp-ar"/><g><g class="rp-b"><rect width="72" height="30" x="6" y="100" class="rp-1" rx="6"/><text x="42" y="121" class="rp-nd" text-anchor="middle">1</text></g><g class="rp-b"><rect width="72" height="54" x="84" y="76" class="rp-2" rx="6"/><text x="120" y="121" class="rp-nd" text-anchor="middle">2</text></g><g class="rp-b"><rect width="72" height="78" x="162" y="52" class="rp-3" rx="6"/><text x="198" y="121" class="rp-n" text-anchor="middle">3</text></g><g class="rp-b"><rect width="74" height="102" x="240" y="28" class="rp-4" rx="6"/><text x="277" y="121" class="rp-n" text-anchor="middle">4</text></g></g><rect width="8" height="38" x="6" y="150" class="rp-1" rx="4"/><text x="24" y="164" class="rp-h">1 Protect</text><text x="24" y="183">Calm pain and swelling, let it heal</text><rect width="8" height="38" x="6" y="198" class="rp-2" rx="4"/><text x="24" y="212" class="rp-h">2 Restore movement</text><text x="24" y="231">Gentle exercises to get moving again</text><rect width="8" height="38" x="6" y="246" class="rp-3" rx="4"/><text x="24" y="260" class="rp-h">3 Build strength</text><text x="24" y="279">Gradually harder exercises</text><rect width="8" height="38" x="6" y="294" class="rp-4" rx="4"/><text x="24" y="308" class="rp-h">4 Return to activity</text><text x="24" y="327">Back to work, sport and daily life</text><text x="6" y="358">Phases overlap. You move on when your</text><text x="6" y="376">body is ready, not by the calendar.</text></svg>

@@ -1,0 +1,44 @@
+{
+  "title": "The three stages of frozen shoulder",
+  "desc": "A time bar split into three stages. 1 Freezing: pain builds, often worse at night, and movement starts to reduce. 2 Frozen: stiffness is the main problem, and pain may start to ease. 3 Thawing: movement slowly comes back. How long each stage lasts varies a lot from person to person.",
+  "caption": "Frozen shoulder usually passes through three stages. How long each lasts differs from person to person.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "steps": true,
+    "timeline": "Time",
+    "kitGaps": "The kit has no joint capsule: a soft coral glow marks the shoulder joint. How high the arm lifts in each stage is illustrative.",
+    "notes": [
+      "How long each stage lasts varies a lot from person to person."
+    ],
+    "panels": [
+      {
+        "src": "frozen-shoulder-stages-1",
+        "heading": "Freezing",
+        "text": [
+          "Pain builds, often worse at night.",
+          "Movement starts to reduce."
+        ],
+        "alt": "Freezing: a see-through figure lifts the arm forward to about shoulder height; the shoulder joint glows brightly."
+      },
+      {
+        "src": "frozen-shoulder-stages-2",
+        "heading": "Frozen",
+        "text": [
+          "Stiffness is the main problem.",
+          "Pain may start to ease."
+        ],
+        "alt": "Frozen: the arm lifts only a little way; the glow at the shoulder joint is softer."
+      },
+      {
+        "src": "frozen-shoulder-stages-3",
+        "heading": "Thawing",
+        "text": [
+          "Movement slowly comes back."
+        ],
+        "alt": "Thawing: the arm lifts much higher again; the glow at the shoulder joint is faint."
+      }
+    ]
+  }
+}

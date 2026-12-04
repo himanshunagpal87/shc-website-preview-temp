@@ -1,0 +1,73 @@
+{
+  "title": "Pursed-lip breathing: in for 2, out for 4",
+  "desc": "Breathe in gently through your nose while counting 1, 2. Then breathe out slowly through pursed lips, as if blowing out a candle, while counting 1, 2, 3, 4. A bar shows the in-breath taking two counts and the out-breath taking four, so the out-breath is about twice as long. Keep it gentle and do not force the air out.",
+  "caption": "Pursed-lip breathing: in through the nose for 2, out slowly through pursed lips for 4.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "panels": [
+      {
+        "src": "pursed-lip",
+        "labels": [
+          {
+            "t": "Breathe in",
+            "sub": [
+              "through your nose",
+              "count 1, 2"
+            ],
+            "x": 52,
+            "y": 27.2,
+            "lx": 30,
+            "ly": 15,
+            "side": "l"
+          },
+          {
+            "t": "Breathe out",
+            "sub": [
+              "through pursed lips",
+              "count 1, 2, 3, 4"
+            ],
+            "x": 52.7,
+            "y": 34.8,
+            "lx": 30,
+            "ly": 44,
+            "side": "l"
+          }
+        ],
+        "arrows": [
+          {
+            "tone": "in",
+            "x1": 37,
+            "y1": 22.5,
+            "x2": 50,
+            "y2": 24.2
+          },
+          {
+            "tone": "out",
+            "x1": 50,
+            "y1": 31.6,
+            "x2": 37,
+            "y2": 34.5
+          }
+        ]
+      }
+    ],
+    "bar": [
+      [
+        "In",
+        2,
+        "a"
+      ],
+      [
+        "Out",
+        4,
+        "b"
+      ]
+    ],
+    "notes": [
+      "Out is about twice as long as in.",
+      "Keep it gentle: do not force the air out."
+    ]
+  }
+}

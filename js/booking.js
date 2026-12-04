@@ -44,6 +44,16 @@ function initBookingForm() {
   const form = document.getElementById("bookingForm");
   if (!form) return;
 
+  const referredBySelect = document.getElementById("referred_by"); // stage-j-referred-by-v1
+  if (referredBySelect) {
+    referredBySelect.addEventListener("change", (e) => {
+      const doctorField = document.getElementById("referredByDoctorField");
+      const remarkField = document.getElementById("referredByRemarkField");
+      if (doctorField) doctorField.style.display = e.target.value === "doctor_referral" ? "" : "none";
+      if (remarkField) remarkField.style.display = e.target.value === "other" ? "" : "none";
+    });
+  }
+
   const serviceSelect = form.querySelector("#service_id");
   SERVICES.forEach((s) => {
     const opt = document.createElement("option");
@@ -51,6 +61,13 @@ function initBookingForm() {
     opt.textContent = s.name;
     serviceSelect.appendChild(opt);
   });
+  // ?service=<slug> preselects a service, only when the slug matches a loaded option (anything else is ignored).
+  const want = (new URLSearchParams(location.search).get("service") || "").toLowerCase().slice(0, 80);
+  if (want) {
+    const slug = (t, amp) => t.toLowerCase().replace(/&/g, amp).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const hit = Array.from(serviceSelect.options).find((o) => o.value && (slug(o.text, "and") === want || slug(o.text, "") === want));
+    if (hit) serviceSelect.value = hit.value;
+  }
 
   const dateInput = form.querySelector("#preferred_date");
   const todayIST = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
@@ -95,7 +112,7 @@ function initBookingForm() {
     const rawDigits = phoneInput.value.replace(/\D/g, "");
     if (rawDigits.length < 10) {
       otpStatus.textContent = "Please enter a valid 10-digit phone number.";
-      otpStatus.style.color = "#a3312c";
+      otpStatus.style.color = "var(--danger)";
       return;
     }
     const cleanPhone = normalizePhone(phoneInput.value);
@@ -103,7 +120,7 @@ function initBookingForm() {
     sendCodeBtn.textContent = "Sending...";
     const result = await callRpc("request_phone_otp", { p_phone: cleanPhone });
     if (result.success) {
-      track("otp_requested");
+      track("booking_code_sent");
       otpSection.style.display = "flex";
       otpStatus.textContent = "Code sent! It can take up to a minute to arrive on WhatsApp.";
       otpStatus.style.color = "";
@@ -122,7 +139,7 @@ function initBookingForm() {
       }, 1000);
     } else {
       otpStatus.textContent = result.error || "Could not send code. Please try again.";
-      otpStatus.style.color = "#a3312c";
+      otpStatus.style.color = "var(--danger)";
       sendCodeBtn.disabled = false;
       sendCodeBtn.textContent = "Send Code";
     }
@@ -133,7 +150,7 @@ function initBookingForm() {
     const code = otpCodeInput.value.trim();
     if (code.length !== 6) {
       otpStatus.textContent = "Enter the 6-digit code.";
-      otpStatus.style.color = "#a3312c";
+      otpStatus.style.color = "var(--danger)";
       return;
     }
     verifyCodeBtn.disabled = true;
@@ -144,7 +161,7 @@ function initBookingForm() {
     if (result.success) {
       verifiedPhone = cleanPhone;
       otpStatus.textContent = "Number verified.";
-      otpStatus.style.color = "#1c6b45";
+      otpStatus.style.color = "var(--green)";
       phoneInput.readOnly = true;
       submitBtn.disabled = false;
       submitBtn.style.opacity = "1";
@@ -152,7 +169,7 @@ function initBookingForm() {
       submitBtn.textContent = "Request Appointment";
     } else {
       otpStatus.textContent = result.error || "Incorrect code.";
-      otpStatus.style.color = "#a3312c";
+      otpStatus.style.color = "var(--danger)";
     }
   });
 
@@ -193,6 +210,9 @@ function initBookingForm() {
       service_id: Number(data.service_id),
       requested_slot_time: slotDateTime,
       notes: data.notes ? data.notes.trim() : null,
+      referred_by: data.referred_by || null,
+      referred_by_doctor_name: data.referred_by === "doctor_referral" ? (data.referred_by_doctor_name || "").trim() || null : null,
+      referred_by_other_remark: data.referred_by === "other" ? (data.referred_by_other_remark || "").trim() || null : null,
       honeypot: data.honeypot || null,
     };
     if (BOOKING_SOURCE_ENABLED) {
@@ -482,7 +502,7 @@ async function initArticlePage() {
 const MIN_RATINGS_TO_SHOW = 5;
 // Testing-phase ratings were cleared on 27 Sep 2026; the section appears once
 // real patients have given MIN_RATINGS_TO_SHOW ratings.
-const RATINGS_SECTION_ENABLED = true;
+const RATINGS_SECTION_ENABLED = false; // google-reviews-v1: WhatsApp ratings are internal only; home page links to Google reviews
 
 async function initTestimonials() {
   const section = document.getElementById("testimonials");

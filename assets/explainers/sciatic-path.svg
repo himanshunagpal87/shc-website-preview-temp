@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="sp-t sp-d" class="xp xp-sp" role="img" viewBox="0 0 320 424"><title id="sp-t">Where sciatica pain can travel</title><desc id="sp-d">A simple back view of the lower body. A line runs on one side from the lower back, through the buttock, down the back of the thigh and calf, to the foot. Labels mark the lower back, buttock, back of thigh, calf and foot. Sciatica usually affects one leg.</desc><style>.xp-sp text{font-family:var(--font-body,sans-serif);font-size:14px;font-weight:600;fill:var(--navy)}
+.xp-sp .sp-s{font-size:12px;font-weight:400;fill:var(--text-soft)}
+.xp-sp .sp-ol{fill:none;stroke:var(--text-soft);stroke-linecap:round;stroke-linejoin:round}
+.xp-sp .sp-fl{fill:none;stroke:var(--green-soft);stroke-linecap:round;stroke-linejoin:round}
+.xp-sp .sp-co{fill:var(--text-soft);stroke:var(--text-soft);stroke-width:3;stroke-linejoin:round}
+.xp-sp .sp-cf{fill:var(--green-soft)}
+.xp-sp .sp-ln{fill:none;stroke:var(--text-soft);stroke-width:1.5;stroke-linecap:round}
+.xp-sp .sp-vb{fill:var(--surface);stroke:var(--text-soft);stroke-width:1.2}
+.xp-sp .sp-path{fill:none;stroke:var(--danger);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.xp-sp .sp-dot{fill:var(--danger)}
+.xp-sp .sp-lead{fill:none;stroke:var(--gold);stroke-width:1.5}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-sp .sp-path{animation:sp-fade .8s ease-out both}
+.is-in .xp-sp .sp-k{animation:sp-fade .4s ease-out both}
+.is-in .xp-sp .sp-k:nth-of-type(2){animation-delay:.3s}
+.is-in .xp-sp .sp-k:nth-of-type(3){animation-delay:.6s}
+.is-in .xp-sp .sp-k:nth-of-type(4){animation-delay:.9s}
+.is-in .xp-sp .sp-k:nth-of-type(5){animation-delay:1.2s}
+}
+@keyframes sp-fade{from{opacity:0}}</style><text x="8" y="18" class="sp-s">Back view</text><g aria-hidden="true"><path stroke-width="43" d="m108 160-3 120-2 106m49-226 3 120 2 106" class="sp-ol"/><path stroke-width="17" d="M103 398v8m54-8v8" class="sp-ol"/><path d="M78 30h104l4 80q4 40-8 62H82q-12-22-8-62Z" class="sp-co"/><path stroke-width="40" d="m108 160-3 120-2 106m49-226 3 120 2 106" class="sp-fl"/><path stroke-width="14" d="M103 398v8m54-8v8" class="sp-fl"/><path d="M78 30h104l4 80q4 40-8 62H82q-12-22-8-62Z" class="sp-cf"/><path d="M130 122v48m-46-4q22 10 44 2m4 0q22 8 44-2" class="sp-ln"/><rect width="16" height="11" x="122" y="36" class="sp-vb" rx="3"/><rect width="16" height="11" x="122" y="51" class="sp-vb" rx="3"/><rect width="16" height="11" x="122" y="66" class="sp-vb" rx="3"/><rect width="16" height="11" x="122" y="81" class="sp-vb" rx="3"/><rect width="16" height="11" x="122" y="96" class="sp-vb" rx="3"/></g><path d="M138 96q12 10 14 36 4 28 4 78v72q1 48 1 112" class="sp-path"/><g><g class="sp-k"><circle cx="138" cy="96" r="5" class="sp-dot"/><path d="M146 92h66" class="sp-lead"/><text x="218" y="97">Lower back</text></g><g class="sp-k"><circle cx="152" cy="134" r="5" class="sp-dot"/><path d="M160 134h52" class="sp-lead"/><text x="218" y="139">Buttock</text></g><g class="sp-k"><circle cx="156" cy="222" r="5" class="sp-dot"/><path d="M180 222h32" class="sp-lead"/><text x="218" y="219">Back of</text><text x="218" y="235">thigh</text></g><g class="sp-k"><circle cx="157" cy="330" r="5" class="sp-dot"/><path d="M180 330h32" class="sp-lead"/><text x="218" y="335">Calf</text></g><g class="sp-k"><circle cx="157" cy="394" r="5" class="sp-dot"/><path d="M170 394h42" class="sp-lead"/><text x="218" y="399">Foot</text></g></g><text x="218" y="272" class="sp-s">Usually</text><text x="218" y="288" class="sp-s">one leg</text></svg>

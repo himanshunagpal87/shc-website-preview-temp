@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="pl-t pl-d" class="xp xp-pl" role="img" viewBox="0 0 320 300"><title id="pl-t">Pursed-lip breathing: in for 2, out for 4</title><desc id="pl-d">Breathe in gently through your nose while counting 1, 2. Then breathe out slowly through pursed lips, as if blowing out a candle, while counting 1, 2, 3, 4. A bar shows the in-breath taking two counts and the out-breath taking four, so the out-breath is about twice as long. Keep it gentle and do not force the air out.</desc><style>.xp-pl text{font-family:var(--font-body,sans-serif);font-size:13px;fill:var(--text-soft)}
+.xp-pl .pl-h{font-size:15px;font-weight:600;fill:var(--navy)}
+.xp-pl .pl-c{font-size:14px;font-weight:600;fill:var(--navy)}
+.xp-pl .pl-cd{font-size:14px;font-weight:600;fill:var(--surface)}
+.xp-pl .pl-panel{fill:var(--surface);stroke:var(--border);stroke-width:1.5}
+.xp-pl .pl-lung{fill:var(--green-soft);stroke:var(--green);stroke-width:2;stroke-linejoin:round}
+.xp-pl .pl-air{fill:none;stroke:var(--green);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.xp-pl .pl-airo{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.xp-pl .pl-lip{fill:var(--gold-soft);stroke:var(--navy);stroke-width:2}
+.xp-pl .pl-in{fill:var(--green)}
+.xp-pl .pl-out{fill:var(--gold)}
+.xp-pl .pl-sep{fill:none;stroke:var(--surface);stroke-width:2}
+.xp-pl .pl-mk{fill:var(--navy);opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-pl .pl-mk{animation:pl-mv 6s linear infinite}
+.is-paused .xp-pl .pl-mk{animation-play-state:paused}
+}
+@keyframes pl-mv{0%{opacity:1;transform:translateX(0)}100%{opacity:1;transform:translateX(300px)}}</style><rect width="154" height="164" x="2" y="2" class="pl-panel" rx="12"/><rect width="154" height="164" x="164" y="2" class="pl-panel" rx="12"/><path d="M75 44c-17-2-25 26-23 44q11 6 23-2Zm8 0c17-2 25 26 23 44q-11 6-23-2Z" class="pl-lung"/><path d="M79 16v20m-7-7 7 7 7-7" class="pl-air"/><text x="79" y="120" class="pl-h" text-anchor="middle">Breathe in</text><text x="79" y="138" text-anchor="middle">through your nose</text><text x="79" y="156" text-anchor="middle">count 1, 2</text><ellipse cx="196" cy="62" class="pl-lip" rx="13" ry="6"/><path d="M216 54q24-4 54 2m-54 6h68m-68 8q24 4 54-2" class="pl-airo"/><text x="241" y="120" class="pl-h" text-anchor="middle">Breathe out</text><text x="241" y="138" text-anchor="middle">through pursed lips</text><text x="241" y="156" text-anchor="middle">count 1, 2, 3, 4</text><text x="60" y="196" class="pl-c" text-anchor="middle">In</text><text x="210" y="196" class="pl-c" text-anchor="middle">Out</text><rect width="100" height="34" x="10" y="204" class="pl-in" rx="6"/><rect width="200" height="34" x="110" y="204" class="pl-out" rx="6"/><path d="M60 204v34m50-34v34m50-34v34m50-34v34m50-34v34" class="pl-sep"/><text x="35" y="226" class="pl-cd" text-anchor="middle">1</text><text x="85" y="226" class="pl-cd" text-anchor="middle">2</text><text x="135" y="226" class="pl-c" text-anchor="middle">1</text><text x="185" y="226" class="pl-c" text-anchor="middle">2</text><text x="235" y="226" class="pl-c" text-anchor="middle">3</text><text x="285" y="226" class="pl-c" text-anchor="middle">4</text><rect width="3" height="42" x="9" y="200" class="pl-mk" rx="1.5"/><text x="160" y="266" text-anchor="middle">Out is about twice as long as in.</text><text x="160" y="286" text-anchor="middle">Keep it gentle: do not force the air out.</text></svg>

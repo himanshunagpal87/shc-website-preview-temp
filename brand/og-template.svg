@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Share-image template. tools/brand.mjs fills the double-brace fields: colours from brand.json (color:token), fonts, title lines, logo. Never write a colour here. -->
+  <rect width="1200" height="630" fill="{{color:navy}}"/>
+  <rect x="0" y="0" width="1200" height="630" fill="{{color:navy-deep}}" opacity="0.35"/>
+  <image href="{{logo}}" x="72" y="64" height="150" width="142" preserveAspectRatio="xMinYMin meet"/>
+  <text x="248" y="150" font-family="{{font-body}}" font-size="30" font-weight="600" fill="{{color:on-dark}}">Shivwik Holistic Care</text>
+  <text x="248" y="192" font-family="{{font-body}}" font-size="24" fill="{{color:gold}}">Paschim Vihar, New Delhi</text>
+  <rect x="72" y="268" width="96" height="5" fill="{{color:gold}}"/>
+  <text x="72" y="322" font-family="{{font-body}}" font-size="26" letter-spacing="2" fill="{{color:gold}}">{{eyebrow}}</text>
+  <text x="72" y="410" font-family="{{font-heading}}" font-size="64" font-weight="600" fill="{{color:on-dark}}">{{title1}}</text>
+  <text x="72" y="486" font-family="{{font-heading}}" font-size="64" font-weight="600" fill="{{color:on-dark}}">{{title2}}</text>
+  <text x="72" y="562" font-family="{{font-heading}}" font-size="64" font-weight="600" fill="{{color:on-dark}}">{{title3}}</text>
+</svg>

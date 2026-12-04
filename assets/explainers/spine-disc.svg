@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="sd-t sd-d" class="xp xp-sd" role="img" viewBox="0 0 320 404"><title id="sd-t">Healthy disc and bulging disc, side view</title><desc id="sd-d">Two simple side views of the spine, front on the left and back on the right. Top: a healthy disc sits between two vertebrae, clear of the nerve behind it. Bottom: the disc bulges backwards and touches the nerve, which can cause pain.</desc><style>.xp-sd text{font-family:var(--font-body,sans-serif);font-size:13px;fill:var(--text)}
+.xp-sd .sd-h{font-size:15px;font-weight:600;fill:var(--navy)}
+.xp-sd .sd-s{font-size:12px;fill:var(--text-soft)}
+.xp-sd .sd-panel{fill:var(--surface);stroke:var(--border);stroke-width:1.5}
+.xp-sd .sd-bone{fill:var(--gold-soft);stroke:var(--text-soft);stroke-width:1.8}
+.xp-sd .sd-disc{fill:var(--green-soft);stroke:var(--green);stroke-width:2}
+.xp-sd .sd-core{fill:var(--green);fill-opacity:.45}
+.xp-sd .sd-nerve{fill:none;stroke:var(--gold);stroke-width:6;stroke-linecap:round}
+.xp-sd .sd-hot{fill:none;stroke:var(--danger);stroke-width:7;stroke-linecap:round}
+.xp-sd .sd-lead{fill:none;stroke:var(--text-soft);stroke-width:1.2}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-sd .sd-grow{animation:sd-grow 1s .4s ease-out both;transform-box:fill-box;transform-origin:left center}
+.is-in .xp-sd .sd-hot{animation:sd-fade .5s 1.3s ease-out both}
+}
+@keyframes sd-grow{from{transform:scaleX(.86)}}
+@keyframes sd-fade{from{opacity:0}}</style><g><rect width="316" height="174" x="2" y="2" class="sd-panel" rx="12"/><text x="14" y="24" class="sd-h">Healthy disc</text><rect width="96" height="42" x="88" y="36" class="sd-bone" rx="8"/><path d="M90 81h92q5 9 0 18H90q-5-9 0-18Z" class="sd-disc"/><ellipse cx="136" cy="90" class="sd-core" rx="18" ry="5"/><rect width="96" height="42" x="88" y="102" class="sd-bone" rx="8"/><path d="M214 34v112" class="sd-nerve"/><path d="M78 57h8m-8 33h8m136-40h8" class="sd-lead"/><text x="74" y="62" text-anchor="end">Vertebra</text><text x="74" y="95" text-anchor="end">Disc</text><text x="234" y="55">Nerve</text><text x="88" y="164" class="sd-s">Front</text><text x="226" y="164" class="sd-s" text-anchor="end">Back</text></g><g transform="translate(0 188)"><rect width="316" height="212" x="2" y="2" class="sd-panel" rx="12"/><text x="14" y="24" class="sd-h">Bulging disc</text><rect width="96" height="42" x="88" y="36" class="sd-bone" rx="8"/><g class="sd-grow"><path d="M90 81h92c16 0 29 4 28 9 1 5-12 9-28 9H90q-5-9 0-18Z" class="sd-disc"/><ellipse cx="160" cy="90" class="sd-core" rx="24" ry="5"/></g><rect width="96" height="42" x="88" y="102" class="sd-bone" rx="8"/><path d="M214 34v112" class="sd-nerve"/><path d="M214 80v20" class="sd-hot"/><path d="M78 57h8m-8 33h8m136-40h8m-8 40h10" class="sd-lead"/><text x="74" y="62" text-anchor="end">Vertebra</text><text x="74" y="95" text-anchor="end">Disc</text><text x="234" y="55">Nerve</text><text x="234" y="88">Disc presses</text><text x="234" y="104">on nerve</text><text x="88" y="164" class="sd-s">Front</text><text x="226" y="164" class="sd-s" text-anchor="end">Back</text><text x="14" y="186" class="sd-s">The disc bulges backwards and can</text><text x="14" y="202" class="sd-s">press on a nerve.</text></g></svg>

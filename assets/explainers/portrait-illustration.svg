@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="pi-t pi-d" class="xp xp-pi" role="img" viewBox="0 0 320 320"><title id="pi-t">Abstract leaf illustration</title><desc id="pi-d">An abstract illustration: a soft circle with curved lines and a leaf.</desc><style>.xp-pi .pi-bg{fill:var(--gold-soft)}
+.xp-pi .pi-c{fill:var(--surface)}
+.xp-pi .pi-a{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round}
+.xp-pi .pi-n{fill:none;stroke:var(--navy);stroke-width:3.5;stroke-linecap:round}
+.xp-pi .pi-lf{fill:var(--green-soft);stroke:var(--green);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}</style><rect width="320" height="320" class="pi-bg"/><circle cx="160" cy="160" r="112" class="pi-c"/><path d="M72 214a100 100 0 0 1 48-144m128 36a100 100 0 0 1-48 144" class="pi-a"/><path d="M120 236c20-36 26-76 48-112" class="pi-n"/><path d="M168 124c12-32 54-42 66-34-2 32-38 50-66 34m0 0 48-26" class="pi-lf"/></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="vs-t vs-d" class="xp xp-vs" role="img" viewBox="0 0 320 392"><title id="vs-t">How a visit works, in four steps</title><desc id="vs-d">Four steps joined by a line: 1 Book on WhatsApp, by phone or online. 2 Assessment: your history, how you move, and simple tests. 3 Treatment and a home plan: hands-on care and exercises to do at home. 4 Review: we check your progress and adjust the plan.</desc><style>.xp-vs text{font-family:var(--font-body,sans-serif);font-size:13px;fill:var(--text-soft)}
+.xp-vs .vs-h{font-size:16px;font-weight:600;fill:var(--navy)}
+.xp-vs .vs-n{font-size:15px;font-weight:600;fill:var(--surface)}
+.xp-vs .vs-line{stroke:var(--gold);stroke-width:2;fill:none}
+.xp-vs .vs-num{fill:var(--navy)}
+.xp-vs .vs-box{fill:var(--green-soft)}
+.xp-vs .vs-ic{fill:none;stroke:var(--green);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){
+.is-in .xp-vs .vs-line{animation:vs-grow .9s ease-out both;transform-box:fill-box;transform-origin:top}
+.is-in .xp-vs .vs-s{animation:vs-in .45s ease-out both}
+.is-in .xp-vs .vs-s:nth-of-type(2){animation-delay:.15s}
+.is-in .xp-vs .vs-s:nth-of-type(3){animation-delay:.3s}
+.is-in .xp-vs .vs-s:nth-of-type(4){animation-delay:.45s}
+}
+@keyframes vs-grow{from{transform:scaleY(0)}}
+@keyframes vs-in{from{opacity:0;transform:translateY(8px)}}</style><path d="M26 44v286" class="vs-line"/><g><g class="vs-s"><circle cx="26" cy="30" r="17" class="vs-num"/><text x="26" y="35.5" class="vs-n" text-anchor="middle">1</text><rect width="44" height="44" x="54" y="8" class="vs-box" rx="10"/><g class="vs-ic"><rect width="24" height="22" x="64" y="20" rx="3"/><path d="M64 27h24M70 16v6m12-6v6M71 35l4 3 6-7"/></g><text x="112" y="26" class="vs-h">Book</text><text x="112" y="45">WhatsApp, phone call or</text><text x="112" y="62">the online form</text></g><g class="vs-s"><circle cx="26" cy="128" r="17" class="vs-num"/><text x="26" y="133.5" class="vs-n" text-anchor="middle">2</text><rect width="44" height="44" x="54" y="106" class="vs-box" rx="10"/><g class="vs-ic"><rect width="22" height="27" x="65" y="116" rx="3"/><path d="M71 113h10v6H71Zm-1 14h12m-12 6h12m-12 6h7"/></g><text x="112" y="124" class="vs-h">Assessment</text><text x="112" y="143">Your history, how you</text><text x="112" y="160">move, and simple tests</text></g><g class="vs-s"><circle cx="26" cy="226" r="17" class="vs-num"/><text x="26" y="231.5" class="vs-n" text-anchor="middle">3</text><rect width="44" height="44" x="54" y="204" class="vs-box" rx="10"/><g class="vs-ic"><path d="M64 226h24m-24-7v14m4-17v20m20-17v14m-4-17v20"/></g><text x="112" y="222" class="vs-h">Treatment + home plan</text><text x="112" y="241">Hands-on care, and</text><text x="112" y="258">exercises to do at home</text></g><g class="vs-s"><circle cx="26" cy="324" r="17" class="vs-num"/><text x="26" y="329.5" class="vs-n" text-anchor="middle">4</text><rect width="44" height="44" x="54" y="302" class="vs-box" rx="10"/><g class="vs-ic"><path d="M86 320a11 11 0 1 0-1 11m1-18v7h-7m-8 4 4 4 6-7"/></g><text x="112" y="320" class="vs-h">Review</text><text x="112" y="339">We check your progress</text><text x="112" y="356">and adjust the plan</text></g></g></svg>

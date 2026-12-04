@@ -1,0 +1,62 @@
+{
+  "title": "How the diaphragm moves when you breathe",
+  "desc": "Two simple front views of the chest. Breathing in: the diaphragm, a dome-shaped muscle under the lungs, tightens and flattens downwards, and the lungs fill with air. Breathing out: the diaphragm relaxes and rises back into a dome, and air flows out.",
+  "caption": "The diaphragm is the main breathing muscle. It flattens as you breathe in and rises as you breathe out.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "panels": [
+      {
+        "src": "breathing-cycle-1",
+        "heading": "Breathing in",
+        "text": [
+          "Diaphragm tightens and moves down.",
+          "Lungs fill with air."
+        ],
+        "alt": "Front view of the chest breathing in: the diaphragm under the lungs, highlighted amber, is flatter and lower (below the dashed line that marks its resting height), and the lungs are larger.",
+        "arrows": [
+          {
+            "guide": true,
+            "x1": 12,
+            "y1": 44.5,
+            "x2": 88,
+            "y2": 44.5
+          },
+          {
+            "bold": true,
+            "x1": 50,
+            "y1": 58.099999999999994,
+            "x2": 50,
+            "y2": 69.6
+          }
+        ]
+      },
+      {
+        "src": "breathing-cycle-2",
+        "heading": "Breathing out",
+        "text": [
+          "Diaphragm relaxes and domes up.",
+          "Air flows out."
+        ],
+        "alt": "Front view of the chest breathing out: the diaphragm, highlighted amber, is relaxed and domed up higher, and the lungs are smaller.",
+        "arrows": [
+          {
+            "guide": true,
+            "x1": 12,
+            "y1": 44.5,
+            "x2": 88,
+            "y2": 44.5
+          },
+          {
+            "bold": true,
+            "x1": 50,
+            "y1": 58.3,
+            "x2": 50,
+            "y2": 46.3
+          }
+        ]
+      }
+    ]
+  }
+}

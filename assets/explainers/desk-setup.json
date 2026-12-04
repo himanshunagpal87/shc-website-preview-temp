@@ -1,0 +1,68 @@
+{
+  "title": "Desk set-up checkpoints",
+  "desc": "A simple side view of a person sitting at a desk, with five numbered checkpoints. 1 The top of the screen is at about eye level. 2 The screen is about an arm's length away. 3 Elbows are bent at about 90 degrees with shoulders relaxed. 4 The lower back is supported by the chair. 5 Feet are flat on the floor or on a footrest. Also: get up and move often.",
+  "caption": "Five quick checks for a more comfortable desk set-up.",
+  "note": "Original illustration drawn by hand in SVG for Shivwik Holistic Care. Pending clinical review.",
+  "render3d": {
+    "status": "draft",
+    "source": "Rendered in Blender from the clinic 3D kit (work4.blend, Z-Anatomy / BodyParts3D, CC BY-SA 4.0); scripts in C:/shc-web-tools/fig3d (figs.py, export.mjs, labels.mjs).",
+    "numbered": true,
+    "notes": [
+      "And get up and move often."
+    ],
+    "panels": [
+      {
+        "src": "desk-setup",
+        "labels": [
+          {
+            "t": "Top of screen at about eye level",
+            "x": 36.8,
+            "y": 19.3,
+            "lx": null,
+            "ly": 19,
+            "side": "r"
+          },
+          {
+            "t": "Screen about an arm's length away",
+            "x": 51.5,
+            "y": 15.1,
+            "lx": null,
+            "ly": 18.1,
+            "side": "r"
+          },
+          {
+            "t": "Elbows about 90°, shoulders relaxed",
+            "x": 62.8,
+            "y": 55,
+            "ly": 55,
+            "side": "r"
+          },
+          {
+            "t": "Lower back supported by the chair",
+            "x": 75.8,
+            "y": 56.3,
+            "ly": 56.3,
+            "side": "r"
+          },
+          {
+            "t": "Feet flat on the floor or a footrest",
+            "x": 48.2,
+            "y": 91.4,
+            "lx": null,
+            "ly": 92.4,
+            "side": "r"
+          }
+        ],
+        "arrows": [
+          {
+            "guide": true,
+            "x1": 36.3,
+            "y1": 19.3,
+            "x2": 65.8,
+            "y2": 22.7
+          }
+        ]
+      }
+    ]
+  }
+}
